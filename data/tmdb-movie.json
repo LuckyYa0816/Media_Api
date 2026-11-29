@@ -22,7 +22,7 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-11-29T03:34:17.650Z",
+  "updated_at": "2026-11-29T16:47:43.545Z",
   "total": 10,
   "list": [
     {
@@ -32,15 +32,15 @@
       "sort": 1
     },
     {
-      "tmdb_id": 1595124,
+      "tmdb_id": 1480665,
       "tmdb_type": "movie",
-      "title": "童话继姐妹",
+      "title": "驼背敲钟人：巴黎灵魂",
       "sort": 2
     },
     {
-      "tmdb_id": 1480665,
+      "tmdb_id": 1595124,
       "tmdb_type": "movie",
-      "title": "卡西莫多：巴黎灵魂",
+      "title": "童话继姐妹",
       "sort": 3
     },
     {
@@ -50,9 +50,9 @@
       "sort": 4
     },
     {
-      "tmdb_id": 1131943,
+      "tmdb_id": 1506401,
       "tmdb_type": "movie",
-      "title": "马登",
+      "title": "逝去的孩子",
       "sort": 5
     },
     {
@@ -62,9 +62,9 @@
       "sort": 6
     },
     {
-      "tmdb_id": 1568060,
+      "tmdb_id": 687163,
       "tmdb_type": "movie",
-      "title": "完美骗子",
+      "title": "挽救计划",
       "sort": 7
     },
     {
@@ -80,9 +80,9 @@
       "sort": 9
     },
     {
-      "tmdb_id": 1506401,
+      "tmdb_id": 1568060,
       "tmdb_type": "movie",
-      "title": "逝去的孩子",
+      "title": "完美骗子",
       "sort": 10
     }
   ]
