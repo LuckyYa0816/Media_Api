@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "tv_cn",
-  "updated_at": "2026-11-30T04:01:11.510Z",
+  "updated_at": "2026-11-30T20:56:09.198Z",
   "total": 20,
   "list": [
     {
@@ -59,39 +59,39 @@
       "sort": 6
     },
     {
+      "tmdb_id": 274660,
+      "tmdb_type": "tv",
+      "title": "古乐风华录",
+      "sort": 7
+    },
+    {
       "tmdb_id": 285625,
       "tmdb_type": "tv",
       "title": "小城良方",
-      "sort": 7
+      "sort": 8
     },
     {
       "tmdb_id": 297253,
       "tmdb_type": "tv",
       "title": "伟大的长征",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 289080,
-      "tmdb_type": "tv",
-      "title": "蒸蒸日上",
       "sort": 9
-    },
-    {
-      "tmdb_id": 318349,
-      "tmdb_type": "tv",
-      "title": "宝珠",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 270429,
-      "tmdb_type": "tv",
-      "title": "无声的回响",
-      "sort": 11
     },
     {
       "tmdb_id": null,
       "tmdb_type": "tv",
       "title": "现在就出发 第四季",
+      "sort": 10
+    },
+    {
+      "tmdb_id": 318349,
+      "tmdb_type": "tv",
+      "title": "宝珠",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 289080,
+      "tmdb_type": "tv",
+      "title": "蒸蒸日上",
       "sort": 12
     },
     {
@@ -101,27 +101,27 @@
       "sort": 13
     },
     {
-      "tmdb_id": 339341,
+      "tmdb_id": 270429,
       "tmdb_type": "tv",
-      "title": "风生水起",
+      "title": "无声的回响",
       "sort": 14
     },
     {
-      "tmdb_id": 261315,
+      "tmdb_id": 339341,
       "tmdb_type": "tv",
-      "title": "十万狂花入梦来",
+      "title": "风生水起",
       "sort": 15
-    },
-    {
-      "tmdb_id": 274660,
-      "tmdb_type": "tv",
-      "title": "古乐风华录",
-      "sort": 16
     },
     {
       "tmdb_id": 300146,
       "tmdb_type": "tv",
       "title": "嫁金钗",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 261315,
+      "tmdb_type": "tv",
+      "title": "十万狂花入梦来",
       "sort": 17
     },
     {
