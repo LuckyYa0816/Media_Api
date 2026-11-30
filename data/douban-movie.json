@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-11-29T16:48:15.565Z",
+  "updated_at": "2026-11-30T04:01:29.802Z",
   "total": 20,
   "list": [
     {
@@ -29,33 +29,33 @@
       "sort": 1
     },
     {
-      "tmdb_id": 1401459,
-      "tmdb_type": "movie",
-      "title": "峡湾",
-      "sort": 2
-    },
-    {
       "tmdb_id": 1631314,
       "tmdb_type": "movie",
       "title": "你是电影",
-      "sort": 3
+      "sort": 2
     },
     {
       "tmdb_id": 1617857,
       "tmdb_type": "movie",
       "title": "DB",
-      "sort": 4
+      "sort": 3
     },
     {
-      "tmdb_id": 1785448,
+      "tmdb_id": 1401459,
       "tmdb_type": "movie",
-      "title": "灵魂摆渡·公主梦",
-      "sort": 5
+      "title": "峡湾",
+      "sort": 4
     },
     {
       "tmdb_id": 1422041,
       "tmdb_type": "movie",
       "title": "黑球",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1458300,
+      "tmdb_type": "movie",
+      "title": "蚊子杯：最后一役",
       "sort": 6
     },
     {
@@ -71,27 +71,27 @@
       "sort": 8
     },
     {
-      "tmdb_id": 1476614,
-      "tmdb_type": "movie",
-      "title": "突如其来",
-      "sort": 9
-    },
-    {
-      "tmdb_id": 1458300,
-      "tmdb_type": "movie",
-      "title": "蚊子杯：最后一役",
-      "sort": 10
-    },
-    {
       "tmdb_id": 1595124,
       "tmdb_type": "movie",
       "title": "童话继姐妹",
-      "sort": 11
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1476614,
+      "tmdb_type": "movie",
+      "title": "突如其来",
+      "sort": 10
     },
     {
       "tmdb_id": 1195803,
       "tmdb_type": "movie",
       "title": "编个丈夫",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 1391021,
+      "tmdb_type": "movie",
+      "title": "欢迎来龙餐馆",
       "sort": 12
     },
     {
@@ -113,21 +113,21 @@
       "sort": 15
     },
     {
-      "tmdb_id": 1391021,
+      "tmdb_id": 1567937,
       "tmdb_type": "movie",
-      "title": "欢迎来龙餐馆",
+      "title": "空枪",
       "sort": 16
+    },
+    {
+      "tmdb_id": 1545621,
+      "tmdb_type": "movie",
+      "title": "名侦探柯南：高速公路的堕天使",
+      "sort": 17
     },
     {
       "tmdb_id": 1375441,
       "tmdb_type": "movie",
       "title": "黄金时段",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 1567937,
-      "tmdb_type": "movie",
-      "title": "空枪",
       "sort": 18
     },
     {
@@ -137,9 +137,9 @@
       "sort": 19
     },
     {
-      "tmdb_id": 1545621,
+      "tmdb_id": 1423191,
       "tmdb_type": "movie",
-      "title": "名侦探柯南：高速公路的堕天使",
+      "title": "生化危机：爆发夜",
       "sort": 20
     }
   ]
