@@ -18,7 +18,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "guduo",
-  "updated_at": "2026-11-30T20:56:19.566Z",
+  "updated_at": "2026-12-01T11:35:54.431Z",
   "categories": {
     "剧集": {
       "total": 20,
@@ -42,15 +42,15 @@
           "sort": 3
         },
         {
-          "tmdb_id": 275297,
-          "tmdb_type": "tv",
-          "title": "走马上任",
-          "sort": 4
-        },
-        {
           "tmdb_id": 318349,
           "tmdb_type": "tv",
           "title": "宝珠",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 275297,
+          "tmdb_type": "tv",
+          "title": "走马上任",
           "sort": 5
         },
         {
@@ -90,9 +90,9 @@
           "sort": 11
         },
         {
-          "tmdb_id": 259785,
+          "tmdb_id": 237150,
           "tmdb_type": "tv",
-          "title": "鉴定",
+          "title": "转生贵族凭鉴定技能扭转人生",
           "sort": 12
         },
         {
@@ -149,9 +149,9 @@
       "total": 18,
       "list": [
         {
-          "tmdb_id": 106449,
+          "tmdb_id": 223911,
           "tmdb_type": "tv",
-          "title": "凡人修仙传",
+          "title": "仙逆",
           "sort": 1
         },
         {
@@ -161,21 +161,21 @@
           "sort": 2
         },
         {
-          "tmdb_id": 223911,
+          "tmdb_id": 106449,
           "tmdb_type": "tv",
-          "title": "仙逆",
+          "title": "凡人修仙传",
           "sort": 3
+        },
+        {
+          "tmdb_id": 236534,
+          "tmdb_type": "tv",
+          "title": "牧神记",
+          "sort": 4
         },
         {
           "tmdb_id": 281233,
           "tmdb_type": "tv",
           "title": "光阴之外",
-          "sort": 4
-        },
-        {
-          "tmdb_id": 146339,
-          "tmdb_type": "tv",
-          "title": "大王饶命",
           "sort": 5
         },
         {
@@ -185,45 +185,45 @@
           "sort": 6
         },
         {
-          "tmdb_id": 101172,
+          "tmdb_id": 146339,
           "tmdb_type": "tv",
-          "title": "吞噬星空",
+          "title": "大王饶命",
           "sort": 7
         },
         {
-          "tmdb_id": 236534,
+          "tmdb_id": 101172,
           "tmdb_type": "tv",
-          "title": "牧神记",
+          "title": "吞噬星空",
           "sort": 8
-        },
-        {
-          "tmdb_id": 224839,
-          "tmdb_type": "tv",
-          "title": "遮天",
-          "sort": 9
-        },
-        {
-          "tmdb_id": 229192,
-          "tmdb_type": "tv",
-          "title": "沧元图",
-          "sort": 10
-        },
-        {
-          "tmdb_id": 343700,
-          "tmdb_type": "tv",
-          "title": "穹顶之上",
-          "sort": 11
-        },
-        {
-          "tmdb_id": 97878,
-          "tmdb_type": "tv",
-          "title": "大理寺日志",
-          "sort": 12
         },
         {
           "tmdb_id": 228429,
           "tmdb_type": "tv",
           "title": "斗罗大陆Ⅱ绝世唐门",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 224839,
+          "tmdb_type": "tv",
+          "title": "遮天",
+          "sort": 10
+        },
+        {
+          "tmdb_id": 229192,
+          "tmdb_type": "tv",
+          "title": "沧元图",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 343700,
+          "tmdb_type": "tv",
+          "title": "穹顶之上",
+          "sort": 12
+        },
+        {
+          "tmdb_id": 97878,
+          "tmdb_type": "tv",
+          "title": "大理寺日志",
           "sort": 13
         },
         {
@@ -280,15 +280,15 @@
           "sort": 3
         },
         {
-          "tmdb_id": 301355,
-          "tmdb_type": "tv",
-          "title": "偏爱之恋",
-          "sort": 4
-        },
-        {
           "tmdb_id": 309015,
           "tmdb_type": "tv",
           "title": "日落时分说爱你",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 301355,
+          "tmdb_type": "tv",
+          "title": "偏爱之恋",
           "sort": 5
         },
         {
@@ -310,21 +310,21 @@
           "sort": 8
         },
         {
+          "tmdb_id": 326406,
+          "tmdb_type": "tv",
+          "title": "快乐老家",
+          "sort": 9
+        },
+        {
           "tmdb_id": 329671,
           "tmdb_type": "tv",
           "title": "杨澜访谈录",
-          "sort": 9
+          "sort": 10
         },
         {
           "tmdb_id": 126490,
           "tmdb_type": "tv",
           "title": "我家那闺女",
-          "sort": 10
-        },
-        {
-          "tmdb_id": 326406,
-          "tmdb_type": "tv",
-          "title": "快乐老家",
           "sort": 11
         },
         {
@@ -384,7 +384,7 @@
       ]
     },
     "电影": {
-      "total": 18,
+      "total": 17,
       "list": [
         {
           "tmdb_id": 1599184,
@@ -405,15 +405,15 @@
           "sort": 3
         },
         {
-          "tmdb_id": 1840548,
-          "tmdb_type": "movie",
-          "title": "仰天一笑",
-          "sort": 4
-        },
-        {
           "tmdb_id": 1848147,
           "tmdb_type": "movie",
           "title": "狼蛇行动",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 1840548,
+          "tmdb_type": "movie",
+          "title": "仰天一笑",
           "sort": 5
         },
         {
@@ -423,9 +423,9 @@
           "sort": 6
         },
         {
-          "tmdb_id": 1824073,
+          "tmdb_id": 1745149,
           "tmdb_type": "movie",
-          "title": "诡岭迷窟",
+          "title": "猎虎贰",
           "sort": 7
         },
         {
@@ -435,27 +435,27 @@
           "sort": 8
         },
         {
-          "tmdb_id": 1745149,
-          "tmdb_type": "movie",
-          "title": "猎虎贰",
-          "sort": 9
-        },
-        {
           "tmdb_id": 1563627,
           "tmdb_type": "movie",
           "title": "杯雪·一战成名",
-          "sort": 10
+          "sort": 9
         },
         {
           "tmdb_id": 1813308,
           "tmdb_type": "movie",
           "title": "异变：辐射",
-          "sort": 11
+          "sort": 10
         },
         {
           "tmdb_id": 487805,
           "tmdb_type": "movie",
           "title": "女娲补天",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 1824073,
+          "tmdb_type": "movie",
+          "title": "诡岭迷窟",
           "sort": 12
         },
         {
@@ -487,12 +487,6 @@
           "tmdb_type": "movie",
           "title": "灵魂摆渡·公主之梦",
           "sort": 17
-        },
-        {
-          "tmdb_id": 1818189,
-          "tmdb_type": "movie",
-          "title": "归鹭",
-          "sort": 18
         }
       ]
     }
