@@ -22,19 +22,19 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-01T11:35:19.526Z",
-  "total": 9,
+  "updated_at": "2026-12-02T05:31:04.559Z",
+  "total": 8,
   "list": [
-    {
-      "tmdb_id": 1480665,
-      "tmdb_type": "movie",
-      "title": "卡西莫多：巴黎灵魂",
-      "sort": 1
-    },
     {
       "tmdb_id": 1458300,
       "tmdb_type": "movie",
       "title": "蚊子杯：最后一役",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1480665,
+      "tmdb_type": "movie",
+      "title": "卡西莫多：巴黎灵魂",
       "sort": 2
     },
     {
@@ -50,34 +50,28 @@
       "sort": 4
     },
     {
+      "tmdb_id": 1339713,
+      "tmdb_type": "movie",
+      "title": "痴迷",
+      "sort": 5
+    },
+    {
       "tmdb_id": 1506401,
       "tmdb_type": "movie",
       "title": "逝去的孩子",
-      "sort": 5
+      "sort": 6
     },
     {
       "tmdb_id": 1269325,
       "tmdb_type": "movie",
       "title": "误杀瞒天记3",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 1551025,
-      "tmdb_type": "movie",
-      "title": "守护星",
       "sort": 7
     },
     {
-      "tmdb_id": 1483525,
+      "tmdb_id": 1594516,
       "tmdb_type": "movie",
-      "title": "可能的爱",
+      "title": "幸福圣诞在迪士尼：愿望成真之旅",
       "sort": 8
-    },
-    {
-      "tmdb_id": 1339713,
-      "tmdb_type": "movie",
-      "title": "痴迷",
-      "sort": 9
     }
   ]
 }
