@@ -27,8 +27,8 @@
   },
   "platform": "tmdb",
   "category": "tv_foreign",
-  "updated_at": "2026-12-02T05:31:02.466Z",
-  "total": 19,
+  "updated_at": "2026-12-02T18:02:10.050Z",
+  "total": 20,
   "list": [
     {
       "tmdb_id": 171802,
@@ -37,27 +37,27 @@
       "sort": 1
     },
     {
+      "tmdb_id": 294607,
+      "tmdb_type": "tv",
+      "title": "三位一体：核灭边缘",
+      "sort": 2
+    },
+    {
       "tmdb_id": 84773,
       "tmdb_type": "tv",
       "title": "指环王：力量之戒",
-      "sort": 2
+      "sort": 3
     },
     {
       "tmdb_id": 291507,
       "tmdb_type": "tv",
       "title": "青春共体",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 244447,
       "tmdb_type": "tv",
-      "title": "狩猎娇妻",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 213375,
-      "tmdb_type": "tv",
-      "title": "幻视任务",
+      "title": "狩猎之妻",
       "sort": 5
     },
     {
@@ -67,82 +67,88 @@
       "sort": 6
     },
     {
-      "tmdb_id": 85077,
+      "tmdb_id": 213375,
       "tmdb_type": "tv",
-      "title": "拣选",
+      "title": "幻视任务",
       "sort": 7
     },
     {
-      "tmdb_id": 117488,
+      "tmdb_id": 208921,
       "tmdb_type": "tv",
-      "title": "黄蜂",
+      "title": "对手",
       "sort": 8
     },
     {
-      "tmdb_id": 124364,
+      "tmdb_id": 85077,
       "tmdb_type": "tv",
-      "title": "梦魇绝镇",
+      "title": "拣选",
       "sort": 9
-    },
-    {
-      "tmdb_id": 1434,
-      "tmdb_type": "tv",
-      "title": "恶搞之家",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 338930,
-      "tmdb_type": "tv",
-      "title": "急症最前线",
-      "sort": 11
     },
     {
       "tmdb_id": 456,
       "tmdb_type": "tv",
       "title": "辛普森一家",
+      "sort": 10
+    },
+    {
+      "tmdb_id": 1434,
+      "tmdb_type": "tv",
+      "title": "恶搞之家",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 124364,
+      "tmdb_type": "tv",
+      "title": "梦魇绝镇",
       "sort": 12
-    },
-    {
-      "tmdb_id": 302837,
-      "tmdb_type": "tv",
-      "title": "紧急搜救 20 天",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 96677,
-      "tmdb_type": "tv",
-      "title": "Lupin",
-      "sort": 14
-    },
-    {
-      "tmdb_id": 387,
-      "tmdb_type": "tv",
-      "title": "海绵宝宝",
-      "sort": 15
     },
     {
       "tmdb_id": 211288,
       "tmdb_type": "tv",
       "title": "寻踪者",
-      "sort": 16
+      "sort": 13
+    },
+    {
+      "tmdb_id": 275139,
+      "tmdb_type": "tv",
+      "title": "换母疑云",
+      "sort": 14
     },
     {
       "tmdb_id": 105248,
       "tmdb_type": "tv",
       "title": "赛博朋克：边缘行者",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 105248,
+      "tmdb_type": "tv",
+      "title": "赛博朋克：边缘行者",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 258742,
+      "tmdb_type": "tv",
+      "title": "诉讼女王",
       "sort": 17
+    },
+    {
+      "tmdb_id": 338930,
+      "tmdb_type": "tv",
+      "title": "急症最前线",
+      "sort": 18
     },
     {
       "tmdb_id": 295778,
       "tmdb_type": "tv",
       "title": "实习医生风云",
-      "sort": 18
+      "sort": 19
     },
     {
-      "tmdb_id": 79744,
+      "tmdb_id": 302837,
       "tmdb_type": "tv",
-      "title": "菜鸟老警",
-      "sort": 19
+      "title": "紧急搜救 20 天",
+      "sort": 20
     }
   ]
 }

@@ -18,7 +18,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "guduo",
-  "updated_at": "2026-12-02T05:31:51.559Z",
+  "updated_at": "2026-12-02T18:02:41.140Z",
   "categories": {
     "剧集": {
       "total": 20,
@@ -36,15 +36,15 @@
           "sort": 2
         },
         {
-          "tmdb_id": 270429,
-          "tmdb_type": "tv",
-          "title": "无声的回响",
-          "sort": 3
-        },
-        {
           "tmdb_id": 318349,
           "tmdb_type": "tv",
           "title": "宝珠",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 270429,
+          "tmdb_type": "tv",
+          "title": "无声的回响",
           "sort": 4
         },
         {
@@ -138,9 +138,9 @@
           "sort": 19
         },
         {
-          "tmdb_id": 336706,
+          "tmdb_id": 195909,
           "tmdb_type": "tv",
-          "title": "雷霆令",
+          "title": "重生密码",
           "sort": 20
         }
       ]
@@ -155,51 +155,51 @@
           "sort": 1
         },
         {
+          "tmdb_id": 87007,
+          "tmdb_type": "tv",
+          "title": "武动乾坤",
+          "sort": 2
+        },
+        {
           "tmdb_id": 79481,
           "tmdb_type": "tv",
           "title": "斗破苍穹",
-          "sort": 2
+          "sort": 3
         },
         {
           "tmdb_id": 106449,
           "tmdb_type": "tv",
           "title": "凡人修仙传",
-          "sort": 3
-        },
-        {
-          "tmdb_id": 236534,
-          "tmdb_type": "tv",
-          "title": "牧神记",
           "sort": 4
-        },
-        {
-          "tmdb_id": 281233,
-          "tmdb_type": "tv",
-          "title": "光阴之外",
-          "sort": 5
-        },
-        {
-          "tmdb_id": 124003,
-          "tmdb_type": "tv",
-          "title": "完美世界",
-          "sort": 6
-        },
-        {
-          "tmdb_id": 146339,
-          "tmdb_type": "tv",
-          "title": "大王饶命",
-          "sort": 7
         },
         {
           "tmdb_id": 101172,
           "tmdb_type": "tv",
           "title": "吞噬星空",
+          "sort": 5
+        },
+        {
+          "tmdb_id": 236534,
+          "tmdb_type": "tv",
+          "title": "牧神记",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 281233,
+          "tmdb_type": "tv",
+          "title": "光阴之外",
+          "sort": 7
+        },
+        {
+          "tmdb_id": 124003,
+          "tmdb_type": "tv",
+          "title": "完美世界",
           "sort": 8
         },
         {
-          "tmdb_id": 228429,
+          "tmdb_id": 146339,
           "tmdb_type": "tv",
-          "title": "斗罗大陆Ⅱ绝世唐门",
+          "title": "大王饶命",
           "sort": 9
         },
         {
@@ -215,9 +215,9 @@
           "sort": 11
         },
         {
-          "tmdb_id": 343700,
+          "tmdb_id": 228429,
           "tmdb_type": "tv",
-          "title": "穹顶之上",
+          "title": "斗罗大陆Ⅱ绝世唐门",
           "sort": 12
         },
         {
@@ -239,21 +239,21 @@
           "sort": 15
         },
         {
+          "tmdb_id": 343700,
+          "tmdb_type": "tv",
+          "title": "穹顶之上",
+          "sort": 16
+        },
+        {
           "tmdb_id": 297923,
           "tmdb_type": "tv",
           "title": "灵境行者",
-          "sort": 16
+          "sort": 17
         },
         {
           "tmdb_id": 297924,
           "tmdb_type": "tv",
           "title": "大夏守墓人",
-          "sort": 17
-        },
-        {
-          "tmdb_id": 247568,
-          "tmdb_type": "tv",
-          "title": "狂王",
           "sort": 18
         }
       ]
@@ -274,15 +274,15 @@
           "sort": 2
         },
         {
-          "tmdb_id": 112774,
-          "tmdb_type": "tv",
-          "title": "你好生活",
-          "sort": 3
-        },
-        {
           "tmdb_id": 309015,
           "tmdb_type": "tv",
           "title": "日落时分说爱你",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 281511,
+          "tmdb_type": "tv",
+          "title": "有你的恋歌",
           "sort": 4
         },
         {
@@ -292,15 +292,15 @@
           "sort": 5
         },
         {
-          "tmdb_id": 281511,
+          "tmdb_id": 112774,
           "tmdb_type": "tv",
-          "title": "有你的恋歌",
+          "title": "你好生活",
           "sort": 6
         },
         {
-          "tmdb_id": 239038,
+          "tmdb_id": 326406,
           "tmdb_type": "tv",
-          "title": "爱的修学旅行",
+          "title": "快乐老家",
           "sort": 7
         },
         {
@@ -310,9 +310,9 @@
           "sort": 8
         },
         {
-          "tmdb_id": 326406,
+          "tmdb_id": 239038,
           "tmdb_type": "tv",
-          "title": "快乐老家",
+          "title": "爱的修学旅行",
           "sort": 9
         },
         {

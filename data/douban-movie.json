@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-01T11:35:54.165Z",
+  "updated_at": "2026-12-02T18:02:40.892Z",
   "total": 20,
   "list": [
     {
@@ -71,33 +71,33 @@
       "sort": 8
     },
     {
-      "tmdb_id": 1437981,
-      "tmdb_type": "movie",
-      "title": "懦夫",
-      "sort": 9
-    },
-    {
       "tmdb_id": 1195803,
       "tmdb_type": "movie",
       "title": "编个丈夫",
-      "sort": 10
+      "sort": 9
     },
     {
       "tmdb_id": 1391021,
       "tmdb_type": "movie",
       "title": "欢迎来龙餐馆",
-      "sort": 11
+      "sort": 10
     },
     {
-      "tmdb_id": 1400837,
+      "tmdb_id": 1437981,
       "tmdb_type": "movie",
-      "title": "另一个妈妈",
-      "sort": 12
+      "title": "懦夫",
+      "sort": 11
     },
     {
       "tmdb_id": 1476614,
       "tmdb_type": "movie",
       "title": "突如其来",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1400837,
+      "tmdb_type": "movie",
+      "title": "另一个妈妈",
       "sort": 13
     },
     {
@@ -113,15 +113,15 @@
       "sort": 15
     },
     {
-      "tmdb_id": 1263337,
-      "tmdb_type": "movie",
-      "title": "野兽之心",
-      "sort": 16
-    },
-    {
       "tmdb_id": 1545621,
       "tmdb_type": "movie",
       "title": "名侦探柯南：高速公路的堕天使",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 1263337,
+      "tmdb_type": "movie",
+      "title": "野兽之心",
       "sort": 17
     },
     {
