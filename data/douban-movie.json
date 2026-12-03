@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-02T18:02:40.892Z",
+  "updated_at": "2026-12-03T09:55:56.307Z",
   "total": 20,
   "list": [
     {
@@ -47,15 +47,15 @@
       "sort": 4
     },
     {
-      "tmdb_id": 1785448,
-      "tmdb_type": "movie",
-      "title": "灵魂摆渡·公主梦",
-      "sort": 5
-    },
-    {
       "tmdb_id": 1422041,
       "tmdb_type": "movie",
       "title": "黑球",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1595124,
+      "tmdb_type": "movie",
+      "title": "童话继姐妹",
       "sort": 6
     },
     {
@@ -65,39 +65,39 @@
       "sort": 7
     },
     {
-      "tmdb_id": 1595124,
-      "tmdb_type": "movie",
-      "title": "童话继姐妹",
-      "sort": 8
-    },
-    {
       "tmdb_id": 1195803,
       "tmdb_type": "movie",
       "title": "编个丈夫",
-      "sort": 9
+      "sort": 8
     },
     {
       "tmdb_id": 1391021,
       "tmdb_type": "movie",
       "title": "欢迎来龙餐馆",
-      "sort": 10
+      "sort": 9
     },
     {
       "tmdb_id": 1437981,
       "tmdb_type": "movie",
       "title": "懦夫",
-      "sort": 11
+      "sort": 10
     },
     {
       "tmdb_id": 1476614,
       "tmdb_type": "movie",
       "title": "突如其来",
-      "sort": 12
+      "sort": 11
     },
     {
       "tmdb_id": 1400837,
       "tmdb_type": "movie",
       "title": "另一个妈妈",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1514026,
+      "tmdb_type": "movie",
+      "title": "逃出布迪秀",
       "sort": 13
     },
     {
@@ -107,39 +107,39 @@
       "sort": 14
     },
     {
-      "tmdb_id": 1514026,
-      "tmdb_type": "movie",
-      "title": "逃出布迪秀",
-      "sort": 15
-    },
-    {
       "tmdb_id": 1545621,
       "tmdb_type": "movie",
       "title": "名侦探柯南：高速公路的堕天使",
-      "sort": 16
+      "sort": 15
     },
     {
       "tmdb_id": 1263337,
       "tmdb_type": "movie",
       "title": "野兽之心",
-      "sort": 17
+      "sort": 16
     },
     {
       "tmdb_id": 1567937,
       "tmdb_type": "movie",
       "title": "空枪",
-      "sort": 18
+      "sort": 17
     },
     {
       "tmdb_id": 1375441,
       "tmdb_type": "movie",
       "title": "黄金时段",
-      "sort": 19
+      "sort": 18
     },
     {
       "tmdb_id": 1283515,
       "tmdb_type": "movie",
       "title": "不存在的罪人",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 1423191,
+      "tmdb_type": "movie",
+      "title": "生化危机：爆发夜",
       "sort": 20
     }
   ]

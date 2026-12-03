@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2026-12-02T18:02:05.350Z",
+  "updated_at": "2026-12-03T09:55:33.457Z",
   "total": 30,
   "list": [
     {
@@ -190,18 +190,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 200777
-      },
-      "tmdb_type": "tv",
-      "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "sort": 22
-    },
-    {
-      "tmdb_id": {
         "tv": 321518
       },
       "tmdb_type": "tv",
       "title": "The World's Strongest Witch",
+      "sort": 22
+    },
+    {
+      "tmdb_id": {
+        "tv": 200777
+      },
+      "tmdb_type": "tv",
+      "title": "The Iceblade Sorcerer Shall Rule the World II",
       "sort": 23
     },
     {
