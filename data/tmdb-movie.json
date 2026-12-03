@@ -22,13 +22,13 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-03T09:55:39.714Z",
-  "total": 7,
+  "updated_at": "2026-12-03T22:00:44.943Z",
+  "total": 9,
   "list": [
     {
-      "tmdb_id": 1458300,
+      "tmdb_id": 1137888,
       "tmdb_type": "movie",
-      "title": "蚊子杯：最后一役",
+      "title": "丢失的圣诞礼物",
       "sort": 1
     },
     {
@@ -38,27 +38,27 @@
       "sort": 2
     },
     {
-      "tmdb_id": 1595124,
+      "tmdb_id": 1458300,
       "tmdb_type": "movie",
-      "title": "童话继姐妹",
+      "title": "蚊子杯：最后一役",
       "sort": 3
     },
     {
-      "tmdb_id": 1269325,
+      "tmdb_id": 1588626,
       "tmdb_type": "movie",
-      "title": "误杀瞒天记3",
+      "title": "重返心动圣诞",
       "sort": 4
     },
     {
-      "tmdb_id": 1611767,
+      "tmdb_id": 1422041,
       "tmdb_type": "movie",
-      "title": "风雪同舟",
+      "title": "黑球",
       "sort": 5
     },
     {
-      "tmdb_id": 1506401,
+      "tmdb_id": 1595124,
       "tmdb_type": "movie",
-      "title": "逝去的孩子",
+      "title": "童话继姐妹",
       "sort": 6
     },
     {
@@ -66,6 +66,18 @@
       "tmdb_type": "movie",
       "title": "痴迷",
       "sort": 7
+    },
+    {
+      "tmdb_id": 1611767,
+      "tmdb_type": "movie",
+      "title": "风雪同舟",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 1506401,
+      "tmdb_type": "movie",
+      "title": "逝去的孩子",
+      "sort": 9
     }
   ]
 }
