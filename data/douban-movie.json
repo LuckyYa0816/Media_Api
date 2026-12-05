@@ -19,8 +19,8 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-05T04:09:39.124Z",
-  "total": 19,
+  "updated_at": "2026-12-05T16:53:50.793Z",
+  "total": 20,
   "list": [
     {
       "tmdb_id": 1483525,
@@ -33,6 +33,12 @@
       "tmdb_type": "movie",
       "title": "峡湾",
       "sort": 2
+    },
+    {
+      "tmdb_id": 1457866,
+      "tmdb_type": "movie",
+      "title": "克里夫·布斯的惊险再冒险",
+      "sort": 3
     },
     {
       "tmdb_id": 1319522,
