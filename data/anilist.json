@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2026-12-06T03:44:19.449Z",
+  "updated_at": "2026-12-06T16:52:49.071Z",
   "total": 30,
   "list": [
     {
@@ -182,18 +182,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 297903
-      },
-      "tmdb_type": "tv",
-      "title": "PSYREN",
-      "sort": 21
-    },
-    {
-      "tmdb_id": {
         "tv": 321518
       },
       "tmdb_type": "tv",
       "title": "The World's Strongest Witch",
+      "sort": 21
+    },
+    {
+      "tmdb_id": {
+        "tv": 297903
+      },
+      "tmdb_type": "tv",
+      "title": "PSYREN",
       "sort": 22
     },
     {
