@@ -27,8 +27,8 @@
   },
   "platform": "tmdb",
   "category": "tv_foreign",
-  "updated_at": "2026-12-05T16:53:12.601Z",
-  "total": 24,
+  "updated_at": "2026-12-06T03:44:24.176Z",
+  "total": 25,
   "list": [
     {
       "tmdb_id": 294607,
@@ -43,33 +43,33 @@
       "sort": 2
     },
     {
-      "tmdb_id": 84773,
-      "tmdb_type": "tv",
-      "title": "指环王：力量之戒",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 157061,
-      "tmdb_type": "tv",
-      "title": "魔鬼时刻",
-      "sort": 4
-    },
-    {
       "tmdb_id": 291507,
       "tmdb_type": "tv",
       "title": "青春共体",
-      "sort": 5
+      "sort": 3
+    },
+    {
+      "tmdb_id": 84773,
+      "tmdb_type": "tv",
+      "title": "指环王：力量之戒",
+      "sort": 4
     },
     {
       "tmdb_id": 288672,
       "tmdb_type": "tv",
       "title": "Pride and Prejudice",
-      "sort": 6
+      "sort": 5
     },
     {
       "tmdb_id": 213375,
       "tmdb_type": "tv",
       "title": "幻视任务",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 157061,
+      "tmdb_type": "tv",
+      "title": "魔鬼时刻",
       "sort": 7
     },
     {
@@ -79,57 +79,57 @@
       "sort": 8
     },
     {
-      "tmdb_id": 244447,
-      "tmdb_type": "tv",
-      "title": "狩猎之妻",
-      "sort": 9
-    },
-    {
       "tmdb_id": 334379,
       "tmdb_type": "tv",
       "title": "爱之火",
-      "sort": 10
+      "sort": 9
     },
     {
-      "tmdb_id": 233732,
+      "tmdb_id": 96677,
       "tmdb_type": "tv",
-      "title": "相爱的重量",
-      "sort": 11
+      "title": "Lupin",
+      "sort": 10
     },
     {
       "tmdb_id": 456,
       "tmdb_type": "tv",
       "title": "辛普森一家",
-      "sort": 12
+      "sort": 11
     },
     {
-      "tmdb_id": 343798,
+      "tmdb_id": 244447,
       "tmdb_type": "tv",
-      "title": "第二次世界大战：深入敌后",
-      "sort": 13
+      "title": "狩猎之妻",
+      "sort": 12
     },
     {
       "tmdb_id": 117488,
       "tmdb_type": "tv",
       "title": "黄蜂",
-      "sort": 14
+      "sort": 13
     },
     {
-      "tmdb_id": 65334,
+      "tmdb_id": 312580,
       "tmdb_type": "tv",
-      "title": "奇迹少女",
-      "sort": 15
+      "title": "死神恋人",
+      "sort": 14
     },
     {
       "tmdb_id": 124364,
       "tmdb_type": "tv",
       "title": "梦魇绝镇",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 85077,
+      "tmdb_type": "tv",
+      "title": "拣选",
       "sort": 16
     },
     {
-      "tmdb_id": 101352,
+      "tmdb_id": 387,
       "tmdb_type": "tv",
-      "title": "村委会",
+      "title": "海绵宝宝",
       "sort": 17
     },
     {
@@ -145,15 +145,15 @@
       "sort": 19
     },
     {
-      "tmdb_id": 340516,
+      "tmdb_id": 101352,
       "tmdb_type": "tv",
-      "title": "十二月风起时",
+      "title": "村委会",
       "sort": 20
     },
     {
-      "tmdb_id": 85077,
+      "tmdb_id": 343798,
       "tmdb_type": "tv",
-      "title": "拣选",
+      "title": "第二次世界大战：深入敌后",
       "sort": 21
     },
     {
@@ -163,16 +163,22 @@
       "sort": 22
     },
     {
-      "tmdb_id": 387,
+      "tmdb_id": 194583,
       "tmdb_type": "tv",
-      "title": "海绵宝宝",
+      "title": "行尸走肉：死亡之城",
       "sort": 23
     },
     {
-      "tmdb_id": 211288,
+      "tmdb_id": 275139,
       "tmdb_type": "tv",
-      "title": "寻踪者",
+      "title": "换母疑云",
       "sort": 24
+    },
+    {
+      "tmdb_id": 340516,
+      "tmdb_type": "tv",
+      "title": "十二月风起时",
+      "sort": 25
     }
   ]
 }
