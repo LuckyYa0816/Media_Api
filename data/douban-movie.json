@@ -19,19 +19,19 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-06T16:53:23.630Z",
+  "updated_at": "2026-12-07T04:05:45.571Z",
   "total": 20,
   "list": [
-    {
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "title": "可能的爱",
-      "sort": 1
-    },
     {
       "tmdb_id": 1401459,
       "tmdb_type": "movie",
       "title": "峡湾",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1483525,
+      "tmdb_type": "movie",
+      "title": "可能的爱",
       "sort": 2
     },
     {
@@ -53,15 +53,15 @@
       "sort": 5
     },
     {
-      "tmdb_id": 1458300,
-      "tmdb_type": "movie",
-      "title": "蚊子杯：最后一役",
-      "sort": 6
-    },
-    {
       "tmdb_id": 1195803,
       "tmdb_type": "movie",
       "title": "编个丈夫",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 1458300,
+      "tmdb_type": "movie",
+      "title": "蚊子杯：最后一役",
       "sort": 7
     },
     {
@@ -83,15 +83,15 @@
       "sort": 10
     },
     {
-      "tmdb_id": 1391021,
-      "tmdb_type": "movie",
-      "title": "欢迎来龙餐馆",
-      "sort": 11
-    },
-    {
       "tmdb_id": 1437696,
       "tmdb_type": "movie",
       "title": "故土",
+      "sort": 11
+    },
+    {
+      "tmdb_id": 1391021,
+      "tmdb_type": "movie",
+      "title": "欢迎来龙餐馆",
       "sort": 12
     },
     {
@@ -101,45 +101,45 @@
       "sort": 13
     },
     {
+      "tmdb_id": 1724637,
+      "tmdb_type": "movie",
+      "title": "去你的岛",
+      "sort": 14
+    },
+    {
       "tmdb_id": 1437981,
       "tmdb_type": "movie",
       "title": "懦夫",
-      "sort": 14
+      "sort": 15
     },
     {
       "tmdb_id": 1457866,
       "tmdb_type": "movie",
       "title": "克里夫·布斯的惊险再冒险",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 1724637,
-      "tmdb_type": "movie",
-      "title": "去你的岛",
       "sort": 16
-    },
-    {
-      "tmdb_id": 1400837,
-      "tmdb_type": "movie",
-      "title": "另一个妈妈",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 1545621,
-      "tmdb_type": "movie",
-      "title": "名侦探柯南：高速公路的堕天使",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 1514026,
-      "tmdb_type": "movie",
-      "title": "逃出布迪秀",
-      "sort": 19
     },
     {
       "tmdb_id": 1255833,
       "tmdb_type": "movie",
       "title": "鲸口脱险",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 1400837,
+      "tmdb_type": "movie",
+      "title": "另一个妈妈",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 1545621,
+      "tmdb_type": "movie",
+      "title": "名侦探柯南：高速公路的堕天使",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 1269325,
+      "tmdb_type": "movie",
+      "title": "误杀瞒天记3",
       "sort": 20
     }
   ]
