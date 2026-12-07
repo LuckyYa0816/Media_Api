@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2026-12-07T04:05:15.996Z",
+  "updated_at": "2026-12-07T21:30:51.530Z",
   "total": 30,
   "list": [
     {
@@ -118,18 +118,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 312359
-      },
-      "tmdb_type": "tv",
-      "title": "Dragon Ball Super: Beerus",
-      "sort": 13
-    },
-    {
-      "tmdb_id": {
         "tv": 335790
       },
       "tmdb_type": "tv",
       "title": "I'm Dating a Dark Summoner",
+      "sort": 13
+    },
+    {
+      "tmdb_id": {
+        "tv": 312359
+      },
+      "tmdb_type": "tv",
+      "title": "Dragon Ball Super: Beerus",
       "sort": 14
     },
     {
@@ -158,18 +158,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 117061
-      },
-      "tmdb_type": "tv",
-      "title": "The Detective Is Already Dead Season 2",
-      "sort": 18
-    },
-    {
-      "tmdb_id": {
         "tv": 288588
       },
       "tmdb_type": "tv",
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "sort": 18
+    },
+    {
+      "tmdb_id": {
+        "tv": 117061
+      },
+      "tmdb_type": "tv",
+      "title": "The Detective Is Already Dead Season 2",
       "sort": 19
     },
     {
