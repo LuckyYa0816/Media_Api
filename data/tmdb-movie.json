@@ -22,8 +22,8 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-07T21:30:58.989Z",
-  "total": 11,
+  "updated_at": "2026-12-08T08:03:08.834Z",
+  "total": 10,
   "list": [
     {
       "tmdb_id": 1137888,
@@ -38,39 +38,39 @@
       "sort": 2
     },
     {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 3
-    },
-    {
       "tmdb_id": 1402181,
       "tmdb_type": "movie",
       "title": "案发现场",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 1422041,
+      "tmdb_type": "movie",
+      "title": "黑球",
       "sort": 4
     },
     {
-      "tmdb_id": 1339713,
+      "tmdb_id": 1595124,
       "tmdb_type": "movie",
-      "title": "痴迷",
+      "title": "童话继姐妹",
       "sort": 5
-    },
-    {
-      "tmdb_id": 1519780,
-      "tmdb_type": "movie",
-      "title": "小屁孩日记：圣诞节大暴走",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 687163,
-      "tmdb_type": "movie",
-      "title": "挽救计划",
-      "sort": 7
     },
     {
       "tmdb_id": 1458300,
       "tmdb_type": "movie",
       "title": "蚊子杯：最后一役",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 1339713,
+      "tmdb_type": "movie",
+      "title": "痴迷",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1519780,
+      "tmdb_type": "movie",
+      "title": "小屁孩日记：圣诞节大暴走",
       "sort": 8
     },
     {
@@ -84,12 +84,6 @@
       "tmdb_type": "movie",
       "title": "卡西莫多：巴黎灵魂",
       "sort": 10
-    },
-    {
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "title": "可能的爱",
-      "sort": 11
     }
   ]
 }
