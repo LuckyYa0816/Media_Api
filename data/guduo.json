@@ -18,23 +18,621 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "guduo",
-  "updated_at": "2026-12-08T08:03:54.233Z",
+  "updated_at": "2026-12-08T20:06:22.413Z",
   "categories": {
     "剧集": {
-      "total": 0,
-      "list": []
+      "total": 30,
+      "list": [
+        {
+          "tmdb_id": 300451,
+          "tmdb_type": "tv",
+          "title": "疾风劲草",
+          "sort": 1
+        },
+        {
+          "tmdb_id": 304083,
+          "tmdb_type": "tv",
+          "title": "此刻的生活",
+          "sort": 2
+        },
+        {
+          "tmdb_id": 294498,
+          "tmdb_type": "tv",
+          "title": "多喜一家人",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 274660,
+          "tmdb_type": "tv",
+          "title": "古乐风华录",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 292044,
+          "tmdb_type": "tv",
+          "title": "不为人知的故事",
+          "sort": 5
+        },
+        {
+          "tmdb_id": 203483,
+          "tmdb_type": "tv",
+          "title": "两京十五日",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 339341,
+          "tmdb_type": "tv",
+          "title": "风生水起",
+          "sort": 7
+        },
+        {
+          "tmdb_id": 261315,
+          "tmdb_type": "tv",
+          "title": "十万狂花入梦来",
+          "sort": 8
+        },
+        {
+          "tmdb_id": 318349,
+          "tmdb_type": "tv",
+          "title": "宝珠",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 335739,
+          "tmdb_type": "tv",
+          "title": "你好，我是警察",
+          "sort": 10
+        },
+        {
+          "tmdb_id": 275297,
+          "tmdb_type": "tv",
+          "title": "走马上任",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 279155,
+          "tmdb_type": "tv",
+          "title": "谷雨",
+          "sort": 12
+        },
+        {
+          "tmdb_id": 270429,
+          "tmdb_type": "tv",
+          "title": "无声的回响",
+          "sort": 13
+        },
+        {
+          "tmdb_id": 285625,
+          "tmdb_type": "tv",
+          "title": "小城良方",
+          "sort": 14
+        },
+        {
+          "tmdb_id": 300146,
+          "tmdb_type": "tv",
+          "title": "嫁金钗",
+          "sort": 15
+        },
+        {
+          "tmdb_id": 297253,
+          "tmdb_type": "tv",
+          "title": "伟大的长征",
+          "sort": 16
+        },
+        {
+          "tmdb_id": 307853,
+          "tmdb_type": "tv",
+          "title": "今天是太阳雨",
+          "sort": 17
+        },
+        {
+          "tmdb_id": 286171,
+          "tmdb_type": "tv",
+          "title": "尚公主",
+          "sort": 18
+        },
+        {
+          "tmdb_id": 342678,
+          "tmdb_type": "tv",
+          "title": "偶然回来的一天",
+          "sort": 19
+        },
+        {
+          "tmdb_id": 243236,
+          "tmdb_type": "tv",
+          "title": "飞常日志",
+          "sort": 20
+        },
+        {
+          "tmdb_id": 304452,
+          "tmdb_type": "tv",
+          "title": "玉簟秋",
+          "sort": 21
+        },
+        {
+          "tmdb_id": 282326,
+          "tmdb_type": "tv",
+          "title": "兰香如故",
+          "sort": 22
+        },
+        {
+          "tmdb_id": 299276,
+          "tmdb_type": "tv",
+          "title": "玫瑰战争",
+          "sort": 23
+        },
+        {
+          "tmdb_id": 326202,
+          "tmdb_type": "tv",
+          "title": "骨鉴卿心",
+          "sort": 24
+        },
+        {
+          "tmdb_id": 289080,
+          "tmdb_type": "tv",
+          "title": "蒸蒸日上",
+          "sort": 25
+        },
+        {
+          "tmdb_id": 270431,
+          "tmdb_type": "tv",
+          "title": "折月亮",
+          "sort": 26
+        },
+        {
+          "tmdb_id": 333220,
+          "tmdb_type": "tv",
+          "title": "笑探太平镇",
+          "sort": 27
+        },
+        {
+          "tmdb_id": 279923,
+          "tmdb_type": "tv",
+          "title": "醉梦",
+          "sort": 28
+        },
+        {
+          "tmdb_id": 259785,
+          "tmdb_type": "tv",
+          "title": "鉴定",
+          "sort": 29
+        },
+        {
+          "tmdb_id": 330828,
+          "tmdb_type": "tv",
+          "title": "自首真相",
+          "sort": 30
+        }
+      ]
     },
     "动漫": {
-      "total": 0,
-      "list": []
+      "total": 23,
+      "list": [
+        {
+          "tmdb_id": 223911,
+          "tmdb_type": "tv",
+          "title": "仙逆",
+          "sort": 1
+        },
+        {
+          "tmdb_id": 79481,
+          "tmdb_type": "tv",
+          "title": "斗破苍穹",
+          "sort": 2
+        },
+        {
+          "tmdb_id": 106449,
+          "tmdb_type": "tv",
+          "title": "凡人修仙传",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 261305,
+          "tmdb_type": "tv",
+          "title": "火旺",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 87007,
+          "tmdb_type": "tv",
+          "title": "武动乾坤",
+          "sort": 5
+        },
+        {
+          "tmdb_id": 101172,
+          "tmdb_type": "tv",
+          "title": "吞噬星空",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 236534,
+          "tmdb_type": "tv",
+          "title": "牧神记",
+          "sort": 7
+        },
+        {
+          "tmdb_id": 281233,
+          "tmdb_type": "tv",
+          "title": "光阴之外",
+          "sort": 8
+        },
+        {
+          "tmdb_id": 124003,
+          "tmdb_type": "tv",
+          "title": "完美世界",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 229192,
+          "tmdb_type": "tv",
+          "title": "沧元图",
+          "sort": 10
+        },
+        {
+          "tmdb_id": 228429,
+          "tmdb_type": "tv",
+          "title": "斗罗大陆Ⅱ绝世唐门",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 303287,
+          "tmdb_type": "tv",
+          "title": "一斩苍穹",
+          "sort": 12
+        },
+        {
+          "tmdb_id": 224839,
+          "tmdb_type": "tv",
+          "title": "遮天",
+          "sort": 13
+        },
+        {
+          "tmdb_id": 297923,
+          "tmdb_type": "tv",
+          "title": "灵境行者",
+          "sort": 14
+        },
+        {
+          "tmdb_id": 146339,
+          "tmdb_type": "tv",
+          "title": "大王饶命",
+          "sort": 15
+        },
+        {
+          "tmdb_id": 342667,
+          "tmdb_type": "tv",
+          "title": "傲风",
+          "sort": 16
+        },
+        {
+          "tmdb_id": 97878,
+          "tmdb_type": "tv",
+          "title": "大理寺日志",
+          "sort": 17
+        },
+        {
+          "tmdb_id": 218642,
+          "tmdb_type": "tv",
+          "title": "师兄啊师兄",
+          "sort": 18
+        },
+        {
+          "tmdb_id": 343700,
+          "tmdb_type": "tv",
+          "title": "穹顶之上",
+          "sort": 19
+        },
+        {
+          "tmdb_id": 297924,
+          "tmdb_type": "tv",
+          "title": "大夏守墓人",
+          "sort": 20
+        },
+        {
+          "tmdb_id": 323839,
+          "tmdb_type": "tv",
+          "title": "东大高武学院",
+          "sort": 21
+        },
+        {
+          "tmdb_id": 247568,
+          "tmdb_type": "tv",
+          "title": "狂王",
+          "sort": 22
+        },
+        {
+          "tmdb_id": 259231,
+          "tmdb_type": "tv",
+          "title": "斩神之凡尘神域",
+          "sort": 23
+        }
+      ]
     },
     "综艺": {
-      "total": 0,
-      "list": []
+      "total": 27,
+      "list": [
+        {
+          "tmdb_id": 112732,
+          "tmdb_type": "tv",
+          "title": "哈哈哈哈哈",
+          "sort": 1
+        },
+        {
+          "tmdb_id": 231620,
+          "tmdb_type": "tv",
+          "title": "现在就出发",
+          "sort": 2
+        },
+        {
+          "tmdb_id": 338938,
+          "tmdb_type": "tv",
+          "title": "后会友期",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 281511,
+          "tmdb_type": "tv",
+          "title": "有你的恋歌",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 309015,
+          "tmdb_type": "tv",
+          "title": "日落时分说爱你",
+          "sort": 5
+        },
+        {
+          "tmdb_id": 301355,
+          "tmdb_type": "tv",
+          "title": "偏爱之恋",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 344323,
+          "tmdb_type": "tv",
+          "title": "先出发再说",
+          "sort": 7
+        },
+        {
+          "tmdb_id": 261394,
+          "tmdb_type": "tv",
+          "title": "音乐缘计划",
+          "sort": 8
+        },
+        {
+          "tmdb_id": 112774,
+          "tmdb_type": "tv",
+          "title": "你好生活",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 326406,
+          "tmdb_type": "tv",
+          "title": "快乐老家",
+          "sort": 10
+        },
+        {
+          "tmdb_id": 239038,
+          "tmdb_type": "tv",
+          "title": "爱的修学旅行",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 154770,
+          "tmdb_type": "tv",
+          "title": "你好，星期六",
+          "sort": 12
+        },
+        {
+          "tmdb_id": 341535,
+          "tmdb_type": "tv",
+          "title": "趁热打铁",
+          "sort": 13
+        },
+        {
+          "tmdb_id": 121876,
+          "tmdb_type": "tv",
+          "title": "花儿与少年",
+          "sort": 14
+        },
+        {
+          "tmdb_id": 126490,
+          "tmdb_type": "tv",
+          "title": "我家那闺女",
+          "sort": 15
+        },
+        {
+          "tmdb_id": 329671,
+          "tmdb_type": "tv",
+          "title": "杨澜访谈录",
+          "sort": 16
+        },
+        {
+          "tmdb_id": 103147,
+          "tmdb_type": "tv",
+          "title": "心动的信号",
+          "sort": 17
+        },
+        {
+          "tmdb_id": 239261,
+          "tmdb_type": "tv",
+          "title": "一路前行",
+          "sort": 18
+        },
+        {
+          "tmdb_id": 331649,
+          "tmdb_type": "tv",
+          "title": "大哥小助理",
+          "sort": 19
+        },
+        {
+          "tmdb_id": 339557,
+          "tmdb_type": "tv",
+          "title": "超正的我们",
+          "sort": 20
+        },
+        {
+          "tmdb_id": 299000,
+          "tmdb_type": "tv",
+          "title": "听，谁在唱歌",
+          "sort": 21
+        },
+        {
+          "tmdb_id": 255818,
+          "tmdb_type": "tv",
+          "title": "此生要去的100个地方",
+          "sort": 22
+        },
+        {
+          "tmdb_id": 331569,
+          "tmdb_type": "tv",
+          "title": "不想睡的星期五",
+          "sort": 23
+        },
+        {
+          "tmdb_id": 341991,
+          "tmdb_type": "tv",
+          "title": "我推的歌",
+          "sort": 24
+        },
+        {
+          "tmdb_id": 114473,
+          "tmdb_type": "tv",
+          "title": "名侦探学院",
+          "sort": 25
+        },
+        {
+          "tmdb_id": 304080,
+          "tmdb_type": "tv",
+          "title": "当家爸爸的聚会",
+          "sort": 26
+        },
+        {
+          "tmdb_id": 341771,
+          "tmdb_type": "tv",
+          "title": "夏日的星星",
+          "sort": 27
+        }
+      ]
     },
     "电影": {
-      "total": 0,
-      "list": []
+      "total": 19,
+      "list": [
+        {
+          "tmdb_id": 1483870,
+          "tmdb_type": "movie",
+          "title": "猎毒风暴",
+          "sort": 1
+        },
+        {
+          "tmdb_id": 1599184,
+          "tmdb_type": "movie",
+          "title": "斗破苍穹剧场版：双帝之战",
+          "sort": 2
+        },
+        {
+          "tmdb_id": 1855165,
+          "tmdb_type": "movie",
+          "title": "快跑！孩子",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 1858073,
+          "tmdb_type": "movie",
+          "title": "疍家风云",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 1858306,
+          "tmdb_type": "movie",
+          "title": "蛇窝",
+          "sort": 5
+        },
+        {
+          "tmdb_id": 1842611,
+          "tmdb_type": "movie",
+          "title": "尘缘",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 1861505,
+          "tmdb_type": "movie",
+          "title": "吞天巨蛙",
+          "sort": 7
+        },
+        {
+          "tmdb_id": 1828486,
+          "tmdb_type": "movie",
+          "title": "生死制暴",
+          "sort": 8
+        },
+        {
+          "tmdb_id": 1848147,
+          "tmdb_type": "movie",
+          "title": "狼蛇行动",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 1858644,
+          "tmdb_type": "movie",
+          "title": "盛唐无邪",
+          "sort": 10
+        },
+        {
+          "tmdb_id": 1855182,
+          "tmdb_type": "movie",
+          "title": "迷雾无边",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 1813314,
+          "tmdb_type": "movie",
+          "title": "宝莲灯凡心问天",
+          "sort": 12
+        },
+        {
+          "tmdb_id": 1563627,
+          "tmdb_type": "movie",
+          "title": "杯雪·一战成名",
+          "sort": 13
+        },
+        {
+          "tmdb_id": 1745149,
+          "tmdb_type": "movie",
+          "title": "猎虎贰",
+          "sort": 14
+        },
+        {
+          "tmdb_id": 1817028,
+          "tmdb_type": "movie",
+          "title": "巨蛇闯体校",
+          "sort": 15
+        },
+        {
+          "tmdb_id": 1840548,
+          "tmdb_type": "movie",
+          "title": "仰天一笑",
+          "sort": 16
+        },
+        {
+          "tmdb_id": 487805,
+          "tmdb_type": "movie",
+          "title": "女娲补天",
+          "sort": 17
+        },
+        {
+          "tmdb_id": 1813308,
+          "tmdb_type": "movie",
+          "title": "异变：辐射",
+          "sort": 18
+        },
+        {
+          "tmdb_id": 1824073,
+          "tmdb_type": "movie",
+          "title": "诡岭迷窟",
+          "sort": 19
+        }
+      ]
     }
   }
 }
