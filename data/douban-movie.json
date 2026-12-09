@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-09T07:32:31.286Z",
+  "updated_at": "2026-12-09T23:11:45.303Z",
   "total": 20,
   "list": [
     {
@@ -47,15 +47,15 @@
       "sort": 4
     },
     {
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "title": "可能的爱",
-      "sort": 5
-    },
-    {
       "tmdb_id": 1591961,
       "tmdb_type": "movie",
       "title": "疯了！我女友是女性主义者",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1483525,
+      "tmdb_type": "movie",
+      "title": "可能的爱",
       "sort": 6
     },
     {
@@ -125,15 +125,15 @@
       "sort": 17
     },
     {
-      "tmdb_id": 1255833,
-      "tmdb_type": "movie",
-      "title": "鲸口脱险",
-      "sort": 18
-    },
-    {
       "tmdb_id": 1269325,
       "tmdb_type": "movie",
       "title": "误杀瞒天记3",
+      "sort": 18
+    },
+    {
+      "tmdb_id": 1255833,
+      "tmdb_type": "movie",
+      "title": "鲸口脱险",
       "sort": 19
     },
     {
