@@ -18,7 +18,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "guduo",
-  "updated_at": "2026-12-09T23:11:45.523Z",
+  "updated_at": "2026-12-10T11:09:13.055Z",
   "categories": {
     "剧集": {
       "total": 30,
@@ -42,15 +42,15 @@
           "sort": 3
         },
         {
-          "tmdb_id": 274660,
-          "tmdb_type": "tv",
-          "title": "古乐风华录",
-          "sort": 4
-        },
-        {
           "tmdb_id": 292044,
           "tmdb_type": "tv",
           "title": "不为人知的故事",
+          "sort": 4
+        },
+        {
+          "tmdb_id": 274660,
+          "tmdb_type": "tv",
+          "title": "古乐风华录",
           "sort": 5
         },
         {
@@ -72,15 +72,15 @@
           "sort": 8
         },
         {
-          "tmdb_id": 318349,
-          "tmdb_type": "tv",
-          "title": "宝珠",
-          "sort": 9
-        },
-        {
           "tmdb_id": 335739,
           "tmdb_type": "tv",
           "title": "你好，我是警察",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 318349,
+          "tmdb_type": "tv",
+          "title": "宝珠",
           "sort": 10
         },
         {
@@ -132,15 +132,15 @@
           "sort": 18
         },
         {
-          "tmdb_id": 342678,
-          "tmdb_type": "tv",
-          "title": "偶然回来的一天",
-          "sort": 19
-        },
-        {
           "tmdb_id": 243236,
           "tmdb_type": "tv",
           "title": "飞常日志",
+          "sort": 19
+        },
+        {
+          "tmdb_id": 342678,
+          "tmdb_type": "tv",
+          "title": "偶然回来的一天",
           "sort": 20
         },
         {
@@ -227,27 +227,27 @@
           "sort": 3
         },
         {
-          "tmdb_id": 261305,
-          "tmdb_type": "tv",
-          "title": "火旺",
-          "sort": 4
-        },
-        {
-          "tmdb_id": 87007,
-          "tmdb_type": "tv",
-          "title": "武动乾坤",
-          "sort": 5
-        },
-        {
           "tmdb_id": 101172,
           "tmdb_type": "tv",
           "title": "吞噬星空",
-          "sort": 6
+          "sort": 4
+        },
+        {
+          "tmdb_id": 261305,
+          "tmdb_type": "tv",
+          "title": "火旺",
+          "sort": 5
         },
         {
           "tmdb_id": 236534,
           "tmdb_type": "tv",
           "title": "牧神记",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 87007,
+          "tmdb_type": "tv",
+          "title": "武动乾坤",
           "sort": 7
         },
         {
@@ -269,9 +269,9 @@
           "sort": 10
         },
         {
-          "tmdb_id": 228429,
+          "tmdb_id": 224839,
           "tmdb_type": "tv",
-          "title": "斗罗大陆Ⅱ绝世唐门",
+          "title": "遮天",
           "sort": 11
         },
         {
@@ -281,9 +281,9 @@
           "sort": 12
         },
         {
-          "tmdb_id": 224839,
+          "tmdb_id": 228429,
           "tmdb_type": "tv",
-          "title": "遮天",
+          "title": "斗罗大陆Ⅱ绝世唐门",
           "sort": 13
         },
         {
@@ -305,45 +305,45 @@
           "sort": 16
         },
         {
-          "tmdb_id": 97878,
-          "tmdb_type": "tv",
-          "title": "大理寺日志",
-          "sort": 17
-        },
-        {
           "tmdb_id": 218642,
           "tmdb_type": "tv",
           "title": "师兄啊师兄",
-          "sort": 18
+          "sort": 17
         },
         {
           "tmdb_id": 343700,
           "tmdb_type": "tv",
           "title": "穹顶之上",
-          "sort": 19
+          "sort": 18
         },
         {
           "tmdb_id": 297924,
           "tmdb_type": "tv",
           "title": "大夏守墓人",
-          "sort": 20
+          "sort": 19
         },
         {
           "tmdb_id": 323839,
           "tmdb_type": "tv",
           "title": "东大高武学院",
-          "sort": 21
-        },
-        {
-          "tmdb_id": 247568,
-          "tmdb_type": "tv",
-          "title": "狂王",
-          "sort": 22
+          "sort": 20
         },
         {
           "tmdb_id": 259231,
           "tmdb_type": "tv",
           "title": "斩神之凡尘神域",
+          "sort": 21
+        },
+        {
+          "tmdb_id": 344173,
+          "tmdb_type": "tv",
+          "title": "天启之门",
+          "sort": 22
+        },
+        {
+          "tmdb_id": 341537,
+          "tmdb_type": "tv",
+          "title": "混在末日，独自成仙",
           "sort": 23
         }
       ]
@@ -352,45 +352,45 @@
       "total": 27,
       "list": [
         {
-          "tmdb_id": 112732,
-          "tmdb_type": "tv",
-          "title": "哈哈哈哈哈",
-          "sort": 1
-        },
-        {
           "tmdb_id": 231620,
           "tmdb_type": "tv",
           "title": "现在就出发",
+          "sort": 1
+        },
+        {
+          "tmdb_id": 112732,
+          "tmdb_type": "tv",
+          "title": "哈哈哈哈哈",
           "sort": 2
-        },
-        {
-          "tmdb_id": 338938,
-          "tmdb_type": "tv",
-          "title": "后会友期",
-          "sort": 3
-        },
-        {
-          "tmdb_id": 281511,
-          "tmdb_type": "tv",
-          "title": "有你的恋歌",
-          "sort": 4
         },
         {
           "tmdb_id": 309015,
           "tmdb_type": "tv",
           "title": "日落时分说爱你",
-          "sort": 5
+          "sort": 3
         },
         {
           "tmdb_id": 301355,
           "tmdb_type": "tv",
           "title": "偏爱之恋",
-          "sort": 6
+          "sort": 4
+        },
+        {
+          "tmdb_id": 338938,
+          "tmdb_type": "tv",
+          "title": "后会友期",
+          "sort": 5
         },
         {
           "tmdb_id": 344323,
           "tmdb_type": "tv",
           "title": "先出发再说",
+          "sort": 6
+        },
+        {
+          "tmdb_id": 281511,
+          "tmdb_type": "tv",
+          "title": "有你的恋歌",
           "sort": 7
         },
         {
@@ -460,15 +460,15 @@
           "sort": 18
         },
         {
-          "tmdb_id": 331649,
-          "tmdb_type": "tv",
-          "title": "大哥小助理",
-          "sort": 19
-        },
-        {
           "tmdb_id": 339557,
           "tmdb_type": "tv",
           "title": "超正的我们",
+          "sort": 19
+        },
+        {
+          "tmdb_id": 331649,
+          "tmdb_type": "tv",
+          "title": "大哥小助理",
           "sort": 20
         },
         {
@@ -516,7 +516,7 @@
       ]
     },
     "电影": {
-      "total": 19,
+      "total": 20,
       "list": [
         {
           "tmdb_id": 1483870,
@@ -543,51 +543,51 @@
           "sort": 4
         },
         {
-          "tmdb_id": 1858306,
-          "tmdb_type": "movie",
-          "title": "蛇窝",
-          "sort": 5
-        },
-        {
           "tmdb_id": 1842611,
           "tmdb_type": "movie",
           "title": "尘缘",
-          "sort": 6
+          "sort": 5
         },
         {
-          "tmdb_id": 1861505,
+          "tmdb_id": 1858306,
           "tmdb_type": "movie",
-          "title": "吞天巨蛙",
-          "sort": 7
+          "title": "蛇窝",
+          "sort": 6
         },
         {
           "tmdb_id": 1828486,
           "tmdb_type": "movie",
           "title": "生死制暴",
-          "sort": 8
+          "sort": 7
         },
         {
           "tmdb_id": 1848147,
           "tmdb_type": "movie",
           "title": "狼蛇行动",
-          "sort": 9
+          "sort": 8
         },
         {
-          "tmdb_id": 1858644,
+          "tmdb_id": 1861505,
           "tmdb_type": "movie",
-          "title": "盛唐无邪",
-          "sort": 10
+          "title": "吞天巨蛙",
+          "sort": 9
         },
         {
           "tmdb_id": 1855182,
           "tmdb_type": "movie",
           "title": "迷雾无边",
-          "sort": 11
+          "sort": 10
         },
         {
           "tmdb_id": 1813314,
           "tmdb_type": "movie",
           "title": "宝莲灯凡心问天",
+          "sort": 11
+        },
+        {
+          "tmdb_id": 1745149,
+          "tmdb_type": "movie",
+          "title": "猎虎贰",
           "sort": 12
         },
         {
@@ -597,9 +597,9 @@
           "sort": 13
         },
         {
-          "tmdb_id": 1745149,
+          "tmdb_id": 1858644,
           "tmdb_type": "movie",
-          "title": "猎虎贰",
+          "title": "盛唐无邪",
           "sort": 14
         },
         {
@@ -631,6 +631,12 @@
           "tmdb_type": "movie",
           "title": "诡岭迷窟",
           "sort": 19
+        },
+        {
+          "tmdb_id": 1872421,
+          "tmdb_type": "movie",
+          "title": "我家有个孙悟空",
+          "sort": 20
         }
       ]
     }
