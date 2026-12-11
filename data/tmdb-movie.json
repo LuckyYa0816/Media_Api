@@ -22,8 +22,8 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-10T11:08:26.089Z",
-  "total": 13,
+  "updated_at": "2026-12-11T01:14:44.492Z",
+  "total": 9,
   "list": [
     {
       "tmdb_id": 1137888,
@@ -32,21 +32,21 @@
       "sort": 1
     },
     {
-      "tmdb_id": 1402181,
+      "tmdb_id": 1339713,
       "tmdb_type": "movie",
-      "title": "案发现场",
+      "title": "痴迷",
       "sort": 2
-    },
-    {
-      "tmdb_id": 1588626,
-      "tmdb_type": "movie",
-      "title": "重返心动圣诞",
-      "sort": 3
     },
     {
       "tmdb_id": 1422041,
       "tmdb_type": "movie",
       "title": "黑球",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 1588626,
+      "tmdb_type": "movie",
+      "title": "重返心动圣诞",
       "sort": 4
     },
     {
@@ -62,9 +62,9 @@
       "sort": 6
     },
     {
-      "tmdb_id": 687163,
+      "tmdb_id": 1483525,
       "tmdb_type": "movie",
-      "title": "挽救计划",
+      "title": "可能的爱",
       "sort": 7
     },
     {
@@ -74,34 +74,10 @@
       "sort": 8
     },
     {
-      "tmdb_id": 1458300,
+      "tmdb_id": 687163,
       "tmdb_type": "movie",
-      "title": "蚊子杯：最后一役",
+      "title": "挽救计划",
       "sort": 9
-    },
-    {
-      "tmdb_id": 1084244,
-      "tmdb_type": "movie",
-      "title": "玩具总动员5",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "title": "可能的爱",
-      "sort": 11
-    },
-    {
-      "tmdb_id": 1384216,
-      "tmdb_type": "movie",
-      "title": "末世行者",
-      "sort": 12
-    },
-    {
-      "tmdb_id": 1595124,
-      "tmdb_type": "movie",
-      "title": "童话继姐妹",
-      "sort": 13
     }
   ]
 }

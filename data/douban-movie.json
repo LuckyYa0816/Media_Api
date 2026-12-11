@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-10T11:09:12.829Z",
+  "updated_at": "2026-12-11T01:15:05.565Z",
   "total": 20,
   "list": [
     {
@@ -77,27 +77,27 @@
       "sort": 9
     },
     {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 10
-    },
-    {
       "tmdb_id": 1437696,
       "tmdb_type": "movie",
       "title": "故土",
-      "sort": 11
+      "sort": 10
     },
     {
-      "tmdb_id": 1281331,
+      "tmdb_id": 1422041,
       "tmdb_type": "movie",
-      "title": "社交清算",
-      "sort": 12
+      "title": "黑球",
+      "sort": 11
     },
     {
       "tmdb_id": 1391021,
       "tmdb_type": "movie",
       "title": "欢迎来龙餐馆",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1281331,
+      "tmdb_type": "movie",
+      "title": "社交清算",
       "sort": 13
     },
     {
@@ -113,27 +113,27 @@
       "sort": 15
     },
     {
+      "tmdb_id": 1437511,
+      "tmdb_type": "movie",
+      "title": "干一票大的",
+      "sort": 16
+    },
+    {
       "tmdb_id": 1437981,
       "tmdb_type": "movie",
       "title": "懦夫",
-      "sort": 16
+      "sort": 17
     },
     {
       "tmdb_id": 1269325,
       "tmdb_type": "movie",
       "title": "误杀瞒天记3",
-      "sort": 17
+      "sort": 18
     },
     {
       "tmdb_id": 1255833,
       "tmdb_type": "movie",
       "title": "鲸口脱险",
-      "sort": 18
-    },
-    {
-      "tmdb_id": 1545621,
-      "tmdb_type": "movie",
-      "title": "名侦探柯南：高速公路的堕天使",
       "sort": 19
     },
     {
