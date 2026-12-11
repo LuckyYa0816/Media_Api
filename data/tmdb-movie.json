@@ -22,7 +22,7 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-11T01:14:44.492Z",
+  "updated_at": "2026-12-11T11:57:05.554Z",
   "total": 9,
   "list": [
     {
@@ -32,9 +32,9 @@
       "sort": 1
     },
     {
-      "tmdb_id": 1339713,
+      "tmdb_id": 1402181,
       "tmdb_type": "movie",
-      "title": "痴迷",
+      "title": "案发现场",
       "sort": 2
     },
     {
@@ -44,39 +44,39 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1588626,
-      "tmdb_type": "movie",
-      "title": "重返心动圣诞",
-      "sort": 4
-    },
-    {
       "tmdb_id": 1339713,
       "tmdb_type": "movie",
       "title": "痴迷",
-      "sort": 5
+      "sort": 4
     },
     {
       "tmdb_id": 1519780,
       "tmdb_type": "movie",
       "title": "小屁孩日记：圣诞节大暴走",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1588626,
+      "tmdb_type": "movie",
+      "title": "重返心动圣诞",
       "sort": 6
-    },
-    {
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "title": "可能的爱",
-      "sort": 7
-    },
-    {
-      "tmdb_id": 1591961,
-      "tmdb_type": "movie",
-      "title": "疯了！我的女友是女性主义者",
-      "sort": 8
     },
     {
       "tmdb_id": 687163,
       "tmdb_type": "movie",
       "title": "挽救计划",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1384216,
+      "tmdb_type": "movie",
+      "title": "末世行者",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 1595124,
+      "tmdb_type": "movie",
+      "title": "童话继姐妹",
       "sort": 9
     }
   ]
