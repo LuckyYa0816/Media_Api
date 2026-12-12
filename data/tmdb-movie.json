@@ -22,37 +22,37 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-12T12:12:53.872Z",
-  "total": 11,
+  "updated_at": "2026-12-12T23:47:49.826Z",
+  "total": 10,
   "list": [
+    {
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "title": "超级倒霉日",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 1623160,
+      "tmdb_type": "movie",
+      "title": "以他之名",
+      "sort": 2
+    },
     {
       "tmdb_id": 1137888,
       "tmdb_type": "movie",
       "title": "丢失的圣诞礼物",
-      "sort": 1
+      "sort": 3
     },
     {
       "tmdb_id": 1625106,
       "tmdb_type": "movie",
       "title": "冻土追击",
-      "sort": 2
-    },
-    {
-      "tmdb_id": 1402181,
-      "tmdb_type": "movie",
-      "title": "案发现场",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 1339713,
       "tmdb_type": "movie",
       "title": "痴迷",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 1519780,
-      "tmdb_type": "movie",
-      "title": "小屁孩日记：圣诞节大暴走",
       "sort": 5
     },
     {
@@ -62,34 +62,28 @@
       "sort": 6
     },
     {
-      "tmdb_id": 687163,
+      "tmdb_id": 1402181,
       "tmdb_type": "movie",
-      "title": "挽救计划",
+      "title": "案发现场",
       "sort": 7
+    },
+    {
+      "tmdb_id": 1519780,
+      "tmdb_type": "movie",
+      "title": "小屁孩日记：圣诞节大暴走",
+      "sort": 8
     },
     {
       "tmdb_id": 1384216,
       "tmdb_type": "movie",
       "title": "末世行者",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 1588626,
-      "tmdb_type": "movie",
-      "title": "重返心动圣诞",
       "sort": 9
     },
     {
-      "tmdb_id": 1595124,
+      "tmdb_id": 947502,
       "tmdb_type": "movie",
-      "title": "童话继姐妹",
+      "title": "青春浪起时",
       "sort": 10
-    },
-    {
-      "tmdb_id": 1084244,
-      "tmdb_type": "movie",
-      "title": "玩具总动员5",
-      "sort": 11
     }
   ]
 }
