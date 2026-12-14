@@ -22,8 +22,8 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-13T23:33:50.836Z",
-  "total": 9,
+  "updated_at": "2026-12-14T10:32:48.644Z",
+  "total": 10,
   "list": [
     {
       "tmdb_id": 1515392,
@@ -50,34 +50,40 @@
       "sort": 4
     },
     {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 5
-    },
-    {
       "tmdb_id": 1339713,
       "tmdb_type": "movie",
       "title": "痴迷",
-      "sort": 6
+      "sort": 5
     },
     {
       "tmdb_id": 1402181,
       "tmdb_type": "movie",
       "title": "案发现场",
-      "sort": 7
+      "sort": 6
     },
     {
-      "tmdb_id": 1595124,
+      "tmdb_id": 1422041,
       "tmdb_type": "movie",
-      "title": "童话继姐妹",
-      "sort": 8
+      "title": "黑球",
+      "sort": 7
     },
     {
       "tmdb_id": 687163,
       "tmdb_type": "movie",
       "title": "挽救计划",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 1384216,
+      "tmdb_type": "movie",
+      "title": "末世行者",
       "sort": 9
+    },
+    {
+      "tmdb_id": 1084244,
+      "tmdb_type": "movie",
+      "title": "玩具总动员5",
+      "sort": 10
     }
   ]
 }
