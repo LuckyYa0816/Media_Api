@@ -18,7 +18,7 @@
   },
   "platform": "anilist",
   "category": "anime_cn",
-  "updated_at": "2026-12-16T03:32:09.125Z",
+  "updated_at": "2026-12-16T10:06:59.847Z",
   "total": 28,
   "list": [
     {
@@ -183,18 +183,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 79141
-      },
-      "tmdb_type": "tv",
-      "title": "Scissor Seven Season 3",
-      "sort": 21
-    },
-    {
-      "tmdb_id": {
         "tv": 262453
       },
       "tmdb_type": "tv",
       "title": "The Fated Magical Princess: Who Made Me a Princess",
+      "sort": 21
+    },
+    {
+      "tmdb_id": {
+        "tv": 79141
+      },
+      "tmdb_type": "tv",
+      "title": "Scissor Seven Season 3",
       "sort": 22
     },
     {

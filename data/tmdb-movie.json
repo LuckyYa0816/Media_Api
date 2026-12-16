@@ -22,7 +22,7 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-16T03:32:15.383Z",
+  "updated_at": "2026-12-16T10:07:05.787Z",
   "total": 7,
   "list": [
     {
@@ -44,15 +44,15 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 4
-    },
-    {
       "tmdb_id": 1339713,
       "tmdb_type": "movie",
       "title": "痴迷",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "title": "丢失的圣诞礼物",
       "sort": 5
     },
     {
@@ -62,9 +62,9 @@
       "sort": 6
     },
     {
-      "tmdb_id": 687163,
+      "tmdb_id": 1402181,
       "tmdb_type": "movie",
-      "title": "挽救计划",
+      "title": "案发现场",
       "sort": 7
     }
   ]
