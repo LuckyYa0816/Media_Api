@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "tv_cn",
-  "updated_at": "2026-12-17T03:05:50.257Z",
+  "updated_at": "2026-12-17T14:56:23.615Z",
   "total": 20,
   "list": [
     {
@@ -83,7 +83,7 @@
       "sort": 10
     },
     {
-      "tmdb_id": 122697,
+      "tmdb_id": 284200,
       "tmdb_type": "tv",
       "title": "新聊斋",
       "sort": 11
