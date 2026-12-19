@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-18T14:46:54.181Z",
+  "updated_at": "2026-12-19T01:56:55.541Z",
   "total": 20,
   "list": [
     {
@@ -53,15 +53,15 @@
       "sort": 5
     },
     {
-      "tmdb_id": 1591961,
-      "tmdb_type": "movie",
-      "title": "疯了！我女友是女性主义者",
-      "sort": 6
-    },
-    {
       "tmdb_id": 1401459,
       "tmdb_type": "movie",
       "title": "峡湾",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 1591961,
+      "tmdb_type": "movie",
+      "title": "疯了！我女友是女性主义者",
       "sort": 7
     },
     {
@@ -107,15 +107,15 @@
       "sort": 14
     },
     {
-      "tmdb_id": 1724637,
-      "tmdb_type": "movie",
-      "title": "去你的岛",
-      "sort": 15
-    },
-    {
       "tmdb_id": 1476614,
       "tmdb_type": "movie",
       "title": "突如其来",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 1724637,
+      "tmdb_type": "movie",
+      "title": "去你的岛",
       "sort": 16
     },
     {
