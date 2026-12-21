@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-20T01:44:29.247Z",
+  "updated_at": "2026-12-21T01:55:02.009Z",
   "total": 20,
   "list": [
     {
@@ -29,33 +29,33 @@
       "sort": 1
     },
     {
-      "tmdb_id": 1400940,
+      "tmdb_id": 1401459,
       "tmdb_type": "movie",
-      "title": "泥面人",
+      "title": "峡湾",
       "sort": 2
+    },
+    {
+      "tmdb_id": 940009,
+      "tmdb_type": "movie",
+      "title": "雷·古恩：黑暗星城",
+      "sort": 3
+    },
+    {
+      "tmdb_id": 1566225,
+      "tmdb_type": "movie",
+      "title": "谜底里的谜题",
+      "sort": 4
     },
     {
       "tmdb_id": 1616908,
       "tmdb_type": "movie",
       "title": "冷藏",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 1370191,
-      "tmdb_type": "movie",
-      "title": "温柔以待",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 1389765,
-      "tmdb_type": "movie",
-      "title": "蝙蝠侠：骑士陨落 第二部",
       "sort": 5
     },
     {
-      "tmdb_id": 1401459,
+      "tmdb_id": 1400940,
       "tmdb_type": "movie",
-      "title": "峡湾",
+      "title": "泥面人",
       "sort": 6
     },
     {
@@ -71,21 +71,21 @@
       "sort": 8
     },
     {
+      "tmdb_id": 1165366,
+      "tmdb_type": "movie",
+      "title": "戴高乐之战：淬炼时代",
+      "sort": 9
+    },
+    {
       "tmdb_id": 1437696,
       "tmdb_type": "movie",
       "title": "故土",
-      "sort": 9
+      "sort": 10
     },
     {
       "tmdb_id": 1195803,
       "tmdb_type": "movie",
       "title": "编个丈夫",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 1165366,
-      "tmdb_type": "movie",
-      "title": "戴高乐之战：淬炼时代",
       "sort": 11
     },
     {
@@ -113,15 +113,15 @@
       "sort": 15
     },
     {
-      "tmdb_id": 1437511,
-      "tmdb_type": "movie",
-      "title": "干一票大的",
-      "sort": 16
-    },
-    {
       "tmdb_id": 1248832,
       "tmdb_type": "movie",
       "title": "挖掘者",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 1437511,
+      "tmdb_type": "movie",
+      "title": "干一票大的",
       "sort": 17
     },
     {
