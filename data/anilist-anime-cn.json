@@ -18,7 +18,7 @@
   },
   "platform": "anilist",
   "category": "anime_cn",
-  "updated_at": "2026-12-21T01:54:33.035Z",
+  "updated_at": "2026-12-21T17:40:53.315Z",
   "total": 28,
   "list": [
     {
@@ -215,18 +215,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 71194
-      },
-      "tmdb_type": "tv",
-      "title": "Quanzhi Gaoshou Specials",
-      "sort": 25
-    },
-    {
-      "tmdb_id": {
         "tv": 223515
       },
       "tmdb_type": "tv",
       "title": "The Girl Downstairs",
+      "sort": 25
+    },
+    {
+      "tmdb_id": {
+        "tv": 71194
+      },
+      "tmdb_type": "tv",
+      "title": "Quanzhi Gaoshou Specials",
       "sort": 26
     },
     {
