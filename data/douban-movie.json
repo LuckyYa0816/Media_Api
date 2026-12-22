@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-21T01:55:02.009Z",
+  "updated_at": "2026-12-22T03:43:59.929Z",
   "total": 20,
   "list": [
     {
@@ -65,21 +65,21 @@
       "sort": 7
     },
     {
-      "tmdb_id": 1591961,
-      "tmdb_type": "movie",
-      "title": "疯了！我女友是女性主义者",
-      "sort": 8
-    },
-    {
       "tmdb_id": 1165366,
       "tmdb_type": "movie",
       "title": "戴高乐之战：淬炼时代",
-      "sort": 9
+      "sort": 8
     },
     {
       "tmdb_id": 1437696,
       "tmdb_type": "movie",
       "title": "故土",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1591961,
+      "tmdb_type": "movie",
+      "title": "疯了！我女友是女性主义者",
       "sort": 10
     },
     {
@@ -89,15 +89,15 @@
       "sort": 11
     },
     {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 12
-    },
-    {
       "tmdb_id": 1381273,
       "tmdb_type": "movie",
       "title": "纸老虎",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1422041,
+      "tmdb_type": "movie",
+      "title": "黑球",
       "sort": 13
     },
     {
@@ -107,21 +107,21 @@
       "sort": 14
     },
     {
-      "tmdb_id": 1458300,
-      "tmdb_type": "movie",
-      "title": "蚊子杯：最后一役",
-      "sort": 15
-    },
-    {
       "tmdb_id": 1248832,
       "tmdb_type": "movie",
       "title": "挖掘者",
-      "sort": 16
+      "sort": 15
     },
     {
       "tmdb_id": 1437511,
       "tmdb_type": "movie",
       "title": "干一票大的",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 1458300,
+      "tmdb_type": "movie",
+      "title": "蚊子杯：最后一役",
       "sort": 17
     },
     {
@@ -131,15 +131,15 @@
       "sort": 18
     },
     {
-      "tmdb_id": 1595124,
+      "tmdb_id": 1272405,
       "tmdb_type": "movie",
-      "title": "童话继姐妹",
+      "title": "功夫",
       "sort": 19
     },
     {
-      "tmdb_id": 1713529,
+      "tmdb_id": 1595124,
       "tmdb_type": "movie",
-      "title": "想你了",
+      "title": "童话继姐妹",
       "sort": 20
     }
   ]

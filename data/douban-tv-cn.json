@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "tv_cn",
-  "updated_at": "2026-12-21T01:54:50.797Z",
+  "updated_at": "2026-12-22T03:43:41.492Z",
   "total": 20,
   "list": [
     {
@@ -35,9 +35,9 @@
       "sort": 2
     },
     {
-      "tmdb_id": null,
+      "tmdb_id": 337644,
       "tmdb_type": "tv",
-      "title": "卿本红尘却相宜",
+      "title": "我合成了全世界",
       "sort": 3
     },
     {
@@ -47,15 +47,15 @@
       "sort": 4
     },
     {
-      "tmdb_id": null,
-      "tmdb_type": "tv",
-      "title": "喜人奇妙夜3",
-      "sort": 5
-    },
-    {
       "tmdb_id": 279405,
       "tmdb_type": "tv",
       "title": "心诉",
+      "sort": 5
+    },
+    {
+      "tmdb_id": null,
+      "tmdb_type": "tv",
+      "title": "喜人奇妙夜3",
       "sort": 6
     },
     {
@@ -71,21 +71,21 @@
       "sort": 8
     },
     {
+      "tmdb_id": null,
+      "tmdb_type": "tv",
+      "title": "现在就出发 第四季",
+      "sort": 9
+    },
+    {
       "tmdb_id": 300451,
       "tmdb_type": "tv",
       "title": "疾风劲草",
-      "sort": 9
+      "sort": 10
     },
     {
       "tmdb_id": 338938,
       "tmdb_type": "tv",
       "title": "后会友期",
-      "sort": 10
-    },
-    {
-      "tmdb_id": null,
-      "tmdb_type": "tv",
-      "title": "现在就出发 第四季",
       "sort": 11
     },
     {
@@ -107,15 +107,15 @@
       "sort": 14
     },
     {
-      "tmdb_id": 297253,
-      "tmdb_type": "tv",
-      "title": "伟大的长征",
-      "sort": 15
-    },
-    {
       "tmdb_id": 307853,
       "tmdb_type": "tv",
       "title": "今天是太阳雨",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 254480,
+      "tmdb_type": "tv",
+      "title": "火场追凶",
       "sort": 16
     },
     {
@@ -125,9 +125,9 @@
       "sort": 17
     },
     {
-      "tmdb_id": 254480,
+      "tmdb_id": 297253,
       "tmdb_type": "tv",
-      "title": "火场追凶",
+      "title": "伟大的长征",
       "sort": 18
     },
     {
@@ -137,9 +137,9 @@
       "sort": 19
     },
     {
-      "tmdb_id": 292044,
+      "tmdb_id": 282326,
       "tmdb_type": "tv",
-      "title": "不为人知的故事",
+      "title": "兰香如故",
       "sort": 20
     }
   ]
