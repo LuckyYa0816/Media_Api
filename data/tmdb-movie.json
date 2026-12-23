@@ -22,8 +22,8 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-23T03:10:08.495Z",
-  "total": 11,
+  "updated_at": "2026-12-23T15:36:11.289Z",
+  "total": 10,
   "list": [
     {
       "tmdb_id": 940009,
@@ -34,7 +34,7 @@
     {
       "tmdb_id": 1623160,
       "tmdb_type": "movie",
-      "title": "以他人之名",
+      "title": "以他之名",
       "sort": 2
     },
     {
@@ -44,15 +44,15 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1515392,
-      "tmdb_type": "movie",
-      "title": "超级倒霉日",
-      "sort": 4
-    },
-    {
       "tmdb_id": 1417487,
       "tmdb_type": "movie",
       "title": "瞒天劫2",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "title": "超级倒霉日",
       "sort": 5
     },
     {
@@ -62,15 +62,15 @@
       "sort": 6
     },
     {
-      "tmdb_id": 687163,
-      "tmdb_type": "movie",
-      "title": "挽救计划",
-      "sort": 7
-    },
-    {
       "tmdb_id": 1559982,
       "tmdb_type": "movie",
       "title": "人生来点甜",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "title": "丢失的圣诞礼物",
       "sort": 8
     },
     {
@@ -80,16 +80,10 @@
       "sort": 9
     },
     {
-      "tmdb_id": 1620662,
+      "tmdb_id": 1084244,
       "tmdb_type": "movie",
-      "title": "叫我冠军队",
+      "title": "玩具总动员5",
       "sort": 10
-    },
-    {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 11
     }
   ]
 }
