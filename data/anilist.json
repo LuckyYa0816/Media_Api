@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2026-12-24T03:02:44.307Z",
+  "updated_at": "2026-12-24T15:29:48.282Z",
   "total": 30,
   "list": [
     {
@@ -150,18 +150,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 126437
-      },
-      "tmdb_type": "tv",
-      "title": "Aoashi Season 2",
-      "sort": 17
-    },
-    {
-      "tmdb_id": {
         "tv": 288588
       },
       "tmdb_type": "tv",
       "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "sort": 17
+    },
+    {
+      "tmdb_id": {
+        "tv": 126437
+      },
+      "tmdb_type": "tv",
+      "title": "Aoashi Season 2",
       "sort": 18
     },
     {
