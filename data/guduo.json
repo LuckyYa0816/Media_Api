@@ -18,21 +18,21 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "guduo",
-  "updated_at": "2026-12-23T15:36:14.152Z",
+  "updated_at": "2026-12-24T03:03:16.603Z",
   "categories": {
     "剧集": {
       "total": 30,
       "list": [
         {
-          "tmdb_id": 284200,
-          "tmdb_type": "tv",
-          "title": "新聊斋",
-          "sort": 1
-        },
-        {
           "tmdb_id": 279405,
           "tmdb_type": "tv",
           "title": "心诉",
+          "sort": 1
+        },
+        {
+          "tmdb_id": 284200,
+          "tmdb_type": "tv",
+          "title": "新聊斋",
           "sort": 2
         },
         {
@@ -72,15 +72,15 @@
           "sort": 8
         },
         {
-          "tmdb_id": 254480,
-          "tmdb_type": "tv",
-          "title": "火场追凶",
-          "sort": 9
-        },
-        {
           "tmdb_id": 345798,
           "tmdb_type": "tv",
           "title": "法医罪影",
+          "sort": 9
+        },
+        {
+          "tmdb_id": 254480,
+          "tmdb_type": "tv",
+          "title": "火场追凶",
           "sort": 10
         },
         {
@@ -156,15 +156,15 @@
           "sort": 22
         },
         {
-          "tmdb_id": 307853,
-          "tmdb_type": "tv",
-          "title": "今天是太阳雨",
-          "sort": 23
-        },
-        {
           "tmdb_id": 270429,
           "tmdb_type": "tv",
           "title": "无声的回响",
+          "sort": 23
+        },
+        {
+          "tmdb_id": 307853,
+          "tmdb_type": "tv",
+          "title": "今天是太阳雨",
           "sort": 24
         },
         {
@@ -180,21 +180,21 @@
           "sort": 26
         },
         {
+          "tmdb_id": 304452,
+          "tmdb_type": "tv",
+          "title": "玉簟秋",
+          "sort": 27
+        },
+        {
           "tmdb_id": 342678,
           "tmdb_type": "tv",
           "title": "偶然回来的一天",
-          "sort": 27
+          "sort": 28
         },
         {
           "tmdb_id": 318349,
           "tmdb_type": "tv",
           "title": "宝珠",
-          "sort": 28
-        },
-        {
-          "tmdb_id": 304452,
-          "tmdb_type": "tv",
-          "title": "玉簟秋",
           "sort": 29
         },
         {
@@ -221,15 +221,15 @@
           "sort": 2
         },
         {
-          "tmdb_id": 101172,
-          "tmdb_type": "tv",
-          "title": "吞噬星空",
-          "sort": 3
-        },
-        {
           "tmdb_id": 106449,
           "tmdb_type": "tv",
           "title": "凡人修仙传",
+          "sort": 3
+        },
+        {
+          "tmdb_id": 101172,
+          "tmdb_type": "tv",
+          "title": "吞噬星空",
           "sort": 4
         },
         {
@@ -251,15 +251,15 @@
           "sort": 7
         },
         {
-          "tmdb_id": 87007,
-          "tmdb_type": "tv",
-          "title": "武动乾坤",
-          "sort": 8
-        },
-        {
           "tmdb_id": 229192,
           "tmdb_type": "tv",
           "title": "沧元图",
+          "sort": 8
+        },
+        {
+          "tmdb_id": 87007,
+          "tmdb_type": "tv",
+          "title": "武动乾坤",
           "sort": 9
         },
         {
@@ -281,27 +281,27 @@
           "sort": 12
         },
         {
-          "tmdb_id": 124003,
-          "tmdb_type": "tv",
-          "title": "完美世界",
-          "sort": 13
-        },
-        {
           "tmdb_id": 224839,
           "tmdb_type": "tv",
           "title": "遮天",
-          "sort": 14
+          "sort": 13
         },
         {
-          "tmdb_id": 303287,
+          "tmdb_id": 124003,
           "tmdb_type": "tv",
-          "title": "一斩苍穹",
-          "sort": 15
+          "title": "完美世界",
+          "sort": 14
         },
         {
           "tmdb_id": 70923,
           "tmdb_type": "tv",
           "title": "镇魂街",
+          "sort": 15
+        },
+        {
+          "tmdb_id": 303287,
+          "tmdb_type": "tv",
+          "title": "一斩苍穹",
           "sort": 16
         },
         {
@@ -358,15 +358,15 @@
           "sort": 1
         },
         {
-          "tmdb_id": 231620,
-          "tmdb_type": "tv",
-          "title": "现在就出发",
-          "sort": 2
-        },
-        {
           "tmdb_id": 338938,
           "tmdb_type": "tv",
           "title": "后会友期",
+          "sort": 2
+        },
+        {
+          "tmdb_id": 231620,
+          "tmdb_type": "tv",
+          "title": "现在就出发",
           "sort": 3
         },
         {
@@ -382,21 +382,21 @@
           "sort": 5
         },
         {
+          "tmdb_id": 301355,
+          "tmdb_type": "tv",
+          "title": "偏爱之恋",
+          "sort": 6
+        },
+        {
           "tmdb_id": 309100,
           "tmdb_type": "tv",
           "title": "宇宙闪烁请注意",
-          "sort": 6
+          "sort": 7
         },
         {
           "tmdb_id": 342259,
           "tmdb_type": "tv",
           "title": "旷野地图加载中",
-          "sort": 7
-        },
-        {
-          "tmdb_id": 301355,
-          "tmdb_type": "tv",
-          "title": "偏爱之恋",
           "sort": 8
         },
         {
@@ -430,15 +430,15 @@
           "sort": 13
         },
         {
-          "tmdb_id": 121876,
+          "tmdb_id": 346346,
           "tmdb_type": "tv",
-          "title": "花儿与少年",
+          "title": "老有意思群友会",
           "sort": 14
         },
         {
-          "tmdb_id": 281511,
+          "tmdb_id": 121876,
           "tmdb_type": "tv",
-          "title": "有你的恋歌",
+          "title": "花儿与少年",
           "sort": 15
         },
         {
@@ -448,9 +448,9 @@
           "sort": 16
         },
         {
-          "tmdb_id": 346346,
+          "tmdb_id": 281511,
           "tmdb_type": "tv",
-          "title": "老有意思群友会",
+          "title": "有你的恋歌",
           "sort": 17
         },
         {
@@ -484,15 +484,15 @@
           "sort": 22
         },
         {
-          "tmdb_id": 114473,
-          "tmdb_type": "tv",
-          "title": "名侦探学院",
-          "sort": 23
-        },
-        {
           "tmdb_id": 299000,
           "tmdb_type": "tv",
           "title": "听，谁在唱歌",
+          "sort": 23
+        },
+        {
+          "tmdb_id": 114473,
+          "tmdb_type": "tv",
+          "title": "名侦探学院",
           "sort": 24
         },
         {
@@ -525,9 +525,9 @@
           "sort": 1
         },
         {
-          "tmdb_id": 1599184,
+          "tmdb_id": 320846,
           "tmdb_type": "movie",
-          "title": "斗破苍穹剧场版：双帝之战",
+          "title": "僵尸飞鲨",
           "sort": 2
         },
         {
@@ -537,57 +537,57 @@
           "sort": 3
         },
         {
-          "tmdb_id": 320846,
+          "tmdb_id": 1599184,
           "tmdb_type": "movie",
-          "title": "僵尸飞鲨",
+          "title": "斗破苍穹剧场版：双帝之战",
           "sort": 4
+        },
+        {
+          "tmdb_id": 1888310,
+          "tmdb_type": "movie",
+          "title": "人间蒸发",
+          "sort": 5
         },
         {
           "tmdb_id": 1877273,
           "tmdb_type": "movie",
           "title": "特种兵王之机械战警",
-          "sort": 5
+          "sort": 6
         },
         {
           "tmdb_id": 1882774,
           "tmdb_type": "movie",
           "title": "极速飞车·巅峰",
-          "sort": 6
+          "sort": 7
         },
         {
           "tmdb_id": 1867158,
           "tmdb_type": "movie",
           "title": "押运风暴",
-          "sort": 7
+          "sort": 8
         },
         {
           "tmdb_id": 1858073,
           "tmdb_type": "movie",
           "title": "疍家风云",
-          "sort": 8
+          "sort": 9
         },
         {
           "tmdb_id": 1848147,
           "tmdb_type": "movie",
           "title": "狼蛇行动",
-          "sort": 9
+          "sort": 10
         },
         {
           "tmdb_id": 1828486,
           "tmdb_type": "movie",
           "title": "生死制暴",
-          "sort": 10
+          "sort": 11
         },
         {
           "tmdb_id": 1855165,
           "tmdb_type": "movie",
           "title": "快跑！孩子",
-          "sort": 11
-        },
-        {
-          "tmdb_id": 1858306,
-          "tmdb_type": "movie",
-          "title": "蛇窝",
           "sort": 12
         },
         {
@@ -597,21 +597,21 @@
           "sort": 13
         },
         {
-          "tmdb_id": 1842611,
+          "tmdb_id": 1858306,
           "tmdb_type": "movie",
-          "title": "尘缘",
+          "title": "蛇窝",
           "sort": 14
-        },
-        {
-          "tmdb_id": 1884858,
-          "tmdb_type": "movie",
-          "title": "大漠小侠",
-          "sort": 15
         },
         {
           "tmdb_id": 1813314,
           "tmdb_type": "movie",
           "title": "宝莲灯凡心问天",
+          "sort": 15
+        },
+        {
+          "tmdb_id": 1884858,
+          "tmdb_type": "movie",
+          "title": "大漠小侠",
           "sort": 16
         }
       ]

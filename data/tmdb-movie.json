@@ -22,8 +22,8 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-23T15:36:11.289Z",
-  "total": 10,
+  "updated_at": "2026-12-24T03:02:53.058Z",
+  "total": 11,
   "list": [
     {
       "tmdb_id": 940009,
@@ -34,37 +34,37 @@
     {
       "tmdb_id": 1623160,
       "tmdb_type": "movie",
-      "title": "以他之名",
+      "title": "En nombre de otro",
       "sort": 2
-    },
-    {
-      "tmdb_id": 1339713,
-      "tmdb_type": "movie",
-      "title": "痴迷",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 1417487,
-      "tmdb_type": "movie",
-      "title": "瞒天劫2",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 1515392,
-      "tmdb_type": "movie",
-      "title": "超级倒霉日",
-      "sort": 5
     },
     {
       "tmdb_id": 1377237,
       "tmdb_type": "movie",
       "title": "护肝人",
-      "sort": 6
+      "sort": 3
+    },
+    {
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "title": "超级倒霉日",
+      "sort": 4
+    },
+    {
+      "tmdb_id": 1417487,
+      "tmdb_type": "movie",
+      "title": "瞒天劫2",
+      "sort": 5
     },
     {
       "tmdb_id": 1559982,
       "tmdb_type": "movie",
       "title": "人生来点甜",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 687163,
+      "tmdb_type": "movie",
+      "title": "挽救计划",
       "sort": 7
     },
     {
@@ -84,6 +84,12 @@
       "tmdb_type": "movie",
       "title": "玩具总动员5",
       "sort": 10
+    },
+    {
+      "tmdb_id": 1619544,
+      "tmdb_type": "movie",
+      "title": "生日不快乐",
+      "sort": 11
     }
   ]
 }
