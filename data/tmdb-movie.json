@@ -22,19 +22,19 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-25T02:55:47.737Z",
-  "total": 10,
+  "updated_at": "2026-12-25T15:31:47.370Z",
+  "total": 9,
   "list": [
-    {
-      "tmdb_id": 940009,
-      "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
-      "sort": 1
-    },
     {
       "tmdb_id": 1457866,
       "tmdb_type": "movie",
       "title": "克里夫·布斯的惊险再冒险",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 940009,
+      "tmdb_type": "movie",
+      "title": "雷·古恩：黑暗星城",
       "sort": 2
     },
     {
@@ -44,46 +44,40 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1417487,
+      "tmdb_id": 1339713,
       "tmdb_type": "movie",
-      "title": "瞒天劫2",
+      "title": "痴迷",
       "sort": 4
-    },
-    {
-      "tmdb_id": 1515392,
-      "tmdb_type": "movie",
-      "title": "超级倒霉日",
-      "sort": 5
-    },
-    {
-      "tmdb_id": 1377237,
-      "tmdb_type": "movie",
-      "title": "护肝人",
-      "sort": 6
-    },
-    {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 7
     },
     {
       "tmdb_id": 687163,
       "tmdb_type": "movie",
       "title": "挽救计划",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1422041,
+      "tmdb_type": "movie",
+      "title": "黑球",
+      "sort": 6
+    },
+    {
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "title": "超级倒霉日",
+      "sort": 7
+    },
+    {
+      "tmdb_id": 1377237,
+      "tmdb_type": "movie",
+      "title": "护肝人",
       "sort": 8
     },
     {
-      "tmdb_id": 1559982,
+      "tmdb_id": 1283515,
       "tmdb_type": "movie",
-      "title": "人生来点甜",
+      "title": "不存在的罪人",
       "sort": 9
-    },
-    {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 10
     }
   ]
 }
