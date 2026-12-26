@@ -22,43 +22,43 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-26T02:48:27.210Z",
-  "total": 12,
+  "updated_at": "2026-12-26T14:45:05.037Z",
+  "total": 11,
   "list": [
-    {
-      "tmdb_id": 940009,
-      "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
-      "sort": 1
-    },
     {
       "tmdb_id": 1457866,
       "tmdb_type": "movie",
       "title": "克里夫·布斯的惊险再冒险",
+      "sort": 1
+    },
+    {
+      "tmdb_id": 940009,
+      "tmdb_type": "movie",
+      "title": "雷·古恩：黑暗星城",
       "sort": 2
+    },
+    {
+      "tmdb_id": 1579433,
+      "tmdb_type": "movie",
+      "title": "跨界任务2",
+      "sort": 3
     },
     {
       "tmdb_id": 1623160,
       "tmdb_type": "movie",
       "title": "En nombre de otro",
-      "sort": 3
-    },
-    {
-      "tmdb_id": 1339713,
-      "tmdb_type": "movie",
-      "title": "痴迷",
       "sort": 4
     },
     {
-      "tmdb_id": 1339713,
+      "tmdb_id": 687163,
       "tmdb_type": "movie",
-      "title": "痴迷",
+      "title": "挽救计划",
       "sort": 5
     },
     {
-      "tmdb_id": 1417487,
+      "tmdb_id": 1422041,
       "tmdb_type": "movie",
-      "title": "瞒天劫2",
+      "title": "黑球",
       "sort": 6
     },
     {
@@ -74,28 +74,22 @@
       "sort": 8
     },
     {
-      "tmdb_id": 687163,
+      "tmdb_id": 1322273,
       "tmdb_type": "movie",
-      "title": "挽救计划",
+      "title": "苍穹之星",
       "sort": 9
+    },
+    {
+      "tmdb_id": 1619544,
+      "tmdb_type": "movie",
+      "title": "生日不快乐",
+      "sort": 10
     },
     {
       "tmdb_id": 1515392,
       "tmdb_type": "movie",
       "title": "超级倒霉日",
-      "sort": 10
-    },
-    {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
       "sort": 11
-    },
-    {
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "title": "丢失的圣诞礼物",
-      "sort": 12
     }
   ]
 }
