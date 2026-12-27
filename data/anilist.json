@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2026-12-27T02:20:31.125Z",
+  "updated_at": "2026-12-27T15:09:38.007Z",
   "total": 30,
   "list": [
     {
@@ -126,18 +126,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 312359
-      },
-      "tmdb_type": "tv",
-      "title": "Dragon Ball Super: Beerus",
-      "sort": 14
-    },
-    {
-      "tmdb_id": {
         "tv": 237150
       },
       "tmdb_type": "tv",
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "sort": 14
+    },
+    {
+      "tmdb_id": {
+        "tv": 312359
+      },
+      "tmdb_type": "tv",
+      "title": "Dragon Ball Super: Beerus",
       "sort": 15
     },
     {
@@ -166,18 +166,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 117061
-      },
-      "tmdb_type": "tv",
-      "title": "The Detective Is Already Dead Season 2",
-      "sort": 19
-    },
-    {
-      "tmdb_id": {
         "tv": 321518
       },
       "tmdb_type": "tv",
       "title": "The World's Strongest Witch",
+      "sort": 19
+    },
+    {
+      "tmdb_id": {
+        "tv": 117061
+      },
+      "tmdb_type": "tv",
+      "title": "The Detective Is Already Dead Season 2",
       "sort": 20
     },
     {
