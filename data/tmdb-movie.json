@@ -22,7 +22,7 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-27T15:09:45.557Z",
+  "updated_at": "2026-12-28T02:43:04.593Z",
   "total": 12,
   "list": [
     {
@@ -44,9 +44,9 @@
       "sort": 3
     },
     {
-      "tmdb_id": 1623160,
+      "tmdb_id": 1339713,
       "tmdb_type": "movie",
-      "title": "En nombre de otro",
+      "title": "痴迷",
       "sort": 4
     },
     {
@@ -56,21 +56,21 @@
       "sort": 5
     },
     {
-      "tmdb_id": 687163,
+      "tmdb_id": 1623160,
       "tmdb_type": "movie",
-      "title": "挽救计划",
+      "title": "En nombre de otro",
       "sort": 6
     },
     {
-      "tmdb_id": 1322273,
+      "tmdb_id": 687163,
       "tmdb_type": "movie",
-      "title": "苍穹之星",
+      "title": "挽救计划",
       "sort": 7
     },
     {
-      "tmdb_id": 1422041,
+      "tmdb_id": 1515392,
       "tmdb_type": "movie",
-      "title": "黑球",
+      "title": "超级倒霉日",
       "sort": 8
     },
     {
@@ -80,15 +80,15 @@
       "sort": 9
     },
     {
-      "tmdb_id": 1377237,
+      "tmdb_id": 1422041,
       "tmdb_type": "movie",
-      "title": "护肝人",
+      "title": "黑球",
       "sort": 10
     },
     {
-      "tmdb_id": 1515392,
+      "tmdb_id": 1377237,
       "tmdb_type": "movie",
-      "title": "超级倒霉日",
+      "title": "护肝人",
       "sort": 11
     },
     {
