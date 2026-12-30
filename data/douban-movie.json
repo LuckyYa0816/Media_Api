@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "movie",
-  "updated_at": "2026-12-29T16:18:05.920Z",
+  "updated_at": "2026-12-30T03:18:50.732Z",
   "total": 20,
   "list": [
     {
@@ -35,21 +35,21 @@
       "sort": 2
     },
     {
+      "tmdb_id": 39928,
+      "tmdb_type": "movie",
+      "title": "狂人日记",
+      "sort": 3
+    },
+    {
       "tmdb_id": 1532610,
       "tmdb_type": "movie",
       "title": "墨",
-      "sort": 3
+      "sort": 4
     },
     {
       "tmdb_id": 1559982,
       "tmdb_type": "movie",
       "title": "人生来点甜",
-      "sort": 4
-    },
-    {
-      "tmdb_id": 1486475,
-      "tmdb_type": "movie",
-      "title": "恶未眠",
       "sort": 5
     },
     {
@@ -89,15 +89,15 @@
       "sort": 11
     },
     {
-      "tmdb_id": 1381273,
-      "tmdb_type": "movie",
-      "title": "纸老虎",
-      "sort": 12
-    },
-    {
       "tmdb_id": 1422041,
       "tmdb_type": "movie",
       "title": "黑球",
+      "sort": 12
+    },
+    {
+      "tmdb_id": 1381273,
+      "tmdb_type": "movie",
+      "title": "纸老虎",
       "sort": 13
     },
     {
@@ -131,15 +131,15 @@
       "sort": 18
     },
     {
-      "tmdb_id": 940009,
+      "tmdb_id": 1562642,
       "tmdb_type": "movie",
-      "title": "雷·古恩：黑暗星城",
+      "title": "鬼影战士",
       "sort": 19
     },
     {
-      "tmdb_id": 1509632,
+      "tmdb_id": 940009,
       "tmdb_type": "movie",
-      "title": "我们不是什么",
+      "title": "雷·古恩：黑暗星城",
       "sort": 20
     }
   ]
