@@ -22,25 +22,25 @@
   },
   "platform": "tmdb",
   "category": "movie",
-  "updated_at": "2026-12-30T15:52:30.716Z",
+  "updated_at": "2026-12-31T03:29:11.035Z",
   "total": 10,
   "list": [
+    {
+      "tmdb_id": 969681,
+      "tmdb_type": "movie",
+      "title": "蜘蛛侠：崭新之日",
+      "sort": 1
+    },
     {
       "tmdb_id": 1457866,
       "tmdb_type": "movie",
       "title": "克里夫·布斯的惊险再冒险",
-      "sort": 1
+      "sort": 2
     },
     {
       "tmdb_id": 940009,
       "tmdb_type": "movie",
       "title": "雷·古恩：黑暗星城",
-      "sort": 2
-    },
-    {
-      "tmdb_id": 1579433,
-      "tmdb_type": "movie",
-      "title": "跨界任务2",
       "sort": 3
     },
     {
@@ -50,39 +50,39 @@
       "sort": 4
     },
     {
-      "tmdb_id": 1422041,
-      "tmdb_type": "movie",
-      "title": "黑球",
-      "sort": 5
-    },
-    {
       "tmdb_id": 687163,
       "tmdb_type": "movie",
       "title": "挽救计划",
+      "sort": 5
+    },
+    {
+      "tmdb_id": 1579433,
+      "tmdb_type": "movie",
+      "title": "跨界任务2",
       "sort": 6
     },
     {
-      "tmdb_id": 1623160,
+      "tmdb_id": 1422041,
       "tmdb_type": "movie",
-      "title": "En nombre de otro",
+      "title": "黑球",
       "sort": 7
-    },
-    {
-      "tmdb_id": 1322273,
-      "tmdb_type": "movie",
-      "title": "逐星征途",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "title": "可能的爱",
-      "sort": 9
     },
     {
       "tmdb_id": 1084244,
       "tmdb_type": "movie",
       "title": "玩具总动员5",
+      "sort": 8
+    },
+    {
+      "tmdb_id": 1623160,
+      "tmdb_type": "movie",
+      "title": "En nombre de otro",
+      "sort": 9
+    },
+    {
+      "tmdb_id": 1483525,
+      "tmdb_type": "movie",
+      "title": "可能的爱",
       "sort": 10
     }
   ]
