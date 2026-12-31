@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2026-12-31T03:29:04.618Z",
+  "updated_at": "2026-12-31T16:04:04.320Z",
   "total": 30,
   "list": [
     {
@@ -126,18 +126,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 312359
-      },
-      "tmdb_type": "tv",
-      "title": "Dragon Ball Super: Beerus",
-      "sort": 14
-    },
-    {
-      "tmdb_id": {
         "tv": 237150
       },
       "tmdb_type": "tv",
       "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "sort": 14
+    },
+    {
+      "tmdb_id": {
+        "tv": 312359
+      },
+      "tmdb_type": "tv",
+      "title": "Dragon Ball Super: Beerus",
       "sort": 15
     },
     {
@@ -182,18 +182,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 316891
-      },
-      "tmdb_type": "tv",
-      "title": "The Cold Sato-san is Only Sweet to Me",
-      "sort": 21
-    },
-    {
-      "tmdb_id": {
         "tv": 297903
       },
       "tmdb_type": "tv",
       "title": "PSYREN",
+      "sort": 21
+    },
+    {
+      "tmdb_id": {
+        "tv": 316891
+      },
+      "tmdb_type": "tv",
+      "title": "The Cold Sato-san is Only Sweet to Me",
       "sort": 22
     },
     {
