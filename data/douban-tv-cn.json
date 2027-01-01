@@ -19,7 +19,7 @@
   },
   "platform": "douban",
   "category": "tv_cn",
-  "updated_at": "2026-12-31T16:04:28.194Z",
+  "updated_at": "2027-01-01T03:36:49.631Z",
   "total": 20,
   "list": [
     {
@@ -65,81 +65,81 @@
       "sort": 7
     },
     {
-      "tmdb_id": 338938,
-      "tmdb_type": "tv",
-      "title": "后会友期",
-      "sort": 8
-    },
-    {
-      "tmdb_id": 310818,
-      "tmdb_type": "tv",
-      "title": "云初令",
-      "sort": 9
-    },
-    {
       "tmdb_id": 282894,
       "tmdb_type": "tv",
       "title": "士兵荣耀",
-      "sort": 10
+      "sort": 8
+    },
+    {
+      "tmdb_id": 338938,
+      "tmdb_type": "tv",
+      "title": "后会友期",
+      "sort": 9
     },
     {
       "tmdb_id": null,
       "tmdb_type": "tv",
       "title": "现在就出发 第四季",
-      "sort": 11
+      "sort": 10
     },
     {
-      "tmdb_id": 347124,
+      "tmdb_id": 310818,
       "tmdb_type": "tv",
-      "title": "请原地结婚",
-      "sort": 12
+      "title": "云初令",
+      "sort": 11
     },
     {
       "tmdb_id": 285625,
       "tmdb_type": "tv",
       "title": "小城良方",
-      "sort": 13
-    },
-    {
-      "tmdb_id": 203483,
-      "tmdb_type": "tv",
-      "title": "两京十五日",
-      "sort": 14
-    },
-    {
-      "tmdb_id": 254364,
-      "tmdb_type": "tv",
-      "title": "隐瞒之事",
-      "sort": 15
-    },
-    {
-      "tmdb_id": 308085,
-      "tmdb_type": "tv",
-      "title": "反人类暴行",
-      "sort": 16
-    },
-    {
-      "tmdb_id": 297253,
-      "tmdb_type": "tv",
-      "title": "伟大的长征",
-      "sort": 17
-    },
-    {
-      "tmdb_id": 300451,
-      "tmdb_type": "tv",
-      "title": "疾风劲草",
-      "sort": 18
+      "sort": 12
     },
     {
       "tmdb_id": 289080,
       "tmdb_type": "tv",
       "title": "蒸蒸日上",
-      "sort": 19
+      "sort": 13
+    },
+    {
+      "tmdb_id": 297253,
+      "tmdb_type": "tv",
+      "title": "伟大的长征",
+      "sort": 14
+    },
+    {
+      "tmdb_id": 347124,
+      "tmdb_type": "tv",
+      "title": "请原地结婚",
+      "sort": 15
+    },
+    {
+      "tmdb_id": 307853,
+      "tmdb_type": "tv",
+      "title": "今天是太阳雨",
+      "sort": 16
+    },
+    {
+      "tmdb_id": 254364,
+      "tmdb_type": "tv",
+      "title": "隐瞒之事",
+      "sort": 17
+    },
+    {
+      "tmdb_id": 308085,
+      "tmdb_type": "tv",
+      "title": "反人类暴行",
+      "sort": 18
     },
     {
       "tmdb_id": 233970,
       "tmdb_type": "tv",
       "title": "广州风云",
+      "sort": 19
+    },
+    {
+      "tmdb_id": 304083,
+      "tmdb_type": "tv",
+      "title": "此刻的生活",
       "sort": 20
     }
   ]
