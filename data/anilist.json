@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2027-01-01T03:36:28.015Z",
+  "updated_at": "2027-01-01T16:27:39.906Z",
   "total": 23,
   "list": [
     {
@@ -190,18 +190,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 325101
-      },
-      "tmdb_type": "tv",
-      "title": "Dengeki Daisy",
-      "sort": 22
-    },
-    {
-      "tmdb_id": {
         "tv": 336994
       },
       "tmdb_type": "tv",
       "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "sort": 22
+    },
+    {
+      "tmdb_id": {
+        "tv": 325101
+      },
+      "tmdb_type": "tv",
+      "title": "Dengeki Daisy",
       "sort": 23
     }
   ]
