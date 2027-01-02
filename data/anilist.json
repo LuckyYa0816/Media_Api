@@ -17,7 +17,7 @@
     "update_frequency": "每天 07:30 和 16:30（北京时间）各更新一次"
   },
   "platform": "anilist",
-  "updated_at": "2027-01-02T03:11:18.814Z",
+  "updated_at": "2027-01-02T15:10:40.288Z",
   "total": 23,
   "list": [
     {
@@ -118,18 +118,18 @@
     },
     {
       "tmdb_id": {
-        "tv": 296551
-      },
-      "tmdb_type": "tv",
-      "title": "Hirayasumi",
-      "sort": 13
-    },
-    {
-      "tmdb_id": {
         "tv": 284563
       },
       "tmdb_type": "tv",
       "title": "The Kept Man of the Princess Knight",
+      "sort": 13
+    },
+    {
+      "tmdb_id": {
+        "tv": 296551
+      },
+      "tmdb_type": "tv",
+      "title": "Hirayasumi",
       "sort": 14
     },
     {
@@ -158,11 +158,19 @@
     },
     {
       "tmdb_id": {
+        "tv": 336994
+      },
+      "tmdb_type": "tv",
+      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "sort": 18
+    },
+    {
+      "tmdb_id": {
         "tv": 314118
       },
       "tmdb_type": "tv",
       "title": "Isshiki-san Wants to Know Love",
-      "sort": 18
+      "sort": 19
     },
     {
       "tmdb_id": {
@@ -170,7 +178,7 @@
       },
       "tmdb_type": "tv",
       "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
-      "sort": 19
+      "sort": 20
     },
     {
       "tmdb_id": {
@@ -178,7 +186,7 @@
       },
       "tmdb_type": "tv",
       "title": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
-      "sort": 20
+      "sort": 21
     },
     {
       "tmdb_id": {
@@ -186,14 +194,6 @@
       },
       "tmdb_type": "tv",
       "title": "MURCIÉLAGO",
-      "sort": 21
-    },
-    {
-      "tmdb_id": {
-        "tv": 336994
-      },
-      "tmdb_type": "tv",
-      "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
       "sort": 22
     },
     {
